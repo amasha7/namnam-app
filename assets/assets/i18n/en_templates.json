@@ -41,5 +41,6 @@
   "نكتب ${symbol.glyph}": "Trace ${symbol.glyph}",
   "اختر ${card.ar}": "Choose ${card.ar}",
   "اختر الصورتين · ${arabicNumber(board.placed.length)} من ٢": "Choose the two pictures · ${arabicNumber(board.placed.length)} of 2",
-  "استخدام اليوم: ${arDigits(c.seconds ~/ 60)} د ${arDigits(c.seconds % 60)} ث · ${arDigits(c.games.length)} ألعاب · ${arDigits(c.stages)} مراحل": "Today: ${arDigits(c.seconds ~/ 60)} min ${arDigits(c.seconds % 60)} sec · ${arDigits(c.games.length)} games · ${arDigits(c.stages)} stages"
+  "استخدام اليوم: ${arDigits(c.seconds ~/ 60)} د ${arDigits(c.seconds % 60)} ث · ${arDigits(c.games.length)} ألعاب · ${arDigits(c.stages)} مراحل": "Today: ${arDigits(c.seconds ~/ 60)} min ${arDigits(c.seconds % 60)} sec · ${arDigits(c.games.length)} games · ${arDigits(c.stages)} stages",
+  "${arDigits(badge.current)} من ${arDigits(badge.target)}": "${arDigits(badge.current)} of ${arDigits(badge.target)}"
 }
