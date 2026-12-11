@@ -14,7 +14,9 @@
     if (ready) return;
     status.textContent = english ? 'Loading is taking a little longer.' : 'التحميل يحتاج وقتًا أطول قليلًا.';
     retry.hidden = false;
+    slow();
   }, 15000);
+  function slow() { if (panel.classList) panel.classList.add('namnam_slow'); }
   function complete() {
     if (ready) return;
     ready = true;
@@ -24,12 +26,15 @@
   function fail() {
     if (ready) return;
     clearTimeout(timer);
+    slow();
     status.textContent = english ? 'We could not start the adventure. Please try again.' : 'تعذّر بدء المغامرة. حاول مرة أخرى.';
     retry.hidden = false;
   }
   retry.onclick = () => location.reload();
-  window.addEventListener('flutter-first-frame', complete, {once: true});
+  // The welcome page takes over from this same scene and calls complete()
+  // once its pictures are ready; other first screens are revealed shortly after.
+  window.addEventListener('flutter-first-frame', () => { if (!ready) setTimeout(complete, 2500); }, {once: true});
   window.addEventListener('error', fail);
   window.addEventListener('unhandledrejection', fail);
-  window.namnamBoot = {complete, fail};
+  window.namnamBoot = {complete, fail, showing: () => !ready};
 })();
