@@ -1,0 +1,35 @@
+<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>حكايات نم نم</title><link rel="stylesheet" href="./reader.css?release=116">
+<header><a id="home" href="../">⌂ نم نم</a><strong id="brand">وقت الحكاية ✨</strong><a class="layout" href="../preview/?page=stories">↔</a><button id="lang">EN</button></header>
+<nav class="storyNav" aria-label="نم نم"><a href="../?tab=learn">نتعلّم</a><a href="../?tab=games">ألعابي</a><a href="../?tab=home">الرئيسية</a><a class="active" href="../?tab=stories">حكاياتي</a><a href="../?tab=rewards">إنجازاتي</a></nav><main><section id="library"><div class="intro"><h1 id="heading"></h1><p id="subtitle"></p><button id="storyResume" hidden></button><button id="storySuggestion"></button></div><div class="libraryTools"><input id="storySearch" type="search" aria-label="ابحث عن حكاية"><select id="storyCategory" aria-label="نوع الحكاية"></select></div><div class="cards" id="cards"></div><p class="hint" id="credit"></p></section>
+<section id="reader" class="hidden" aria-label="Story reader">
+  <div class="readerTop">
+    <button id="back" class="quiet"></button>
+    <strong id="title"></strong>
+    <span id="pageCount" dir="ltr"></span>
+    <details id="readerOptions">
+      <summary aria-label="Story settings">⚙</summary>
+      <div class="optionsPanel">
+        <button id="readerLang" class="quiet"></button>
+        <div class="settings">
+          <button id="mute" aria-label="كتم الحكاية">🔈</button>
+          <label><span id="volumeLabel"></span><input id="narrationVolume" type="range" min="0" max="100" value="100"></label>
+          <label><span id="speedLabel">سرعة القراءة</span><select id="readingSpeed"><option value="0.75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option></select></label><label><span id="textSizeLabel">حجم النص</span><select id="textSize"><option value="1">١×</option><option value="1.25">١٫٢٥×</option><option value="1.5">١٫٥×</option></select></label><label class="autoSetting"><input type="checkbox" id="auto"><span id="autoLabel"></span></label>
+        </div>
+        <details id="full"><summary id="fullLabel"></summary><p id="fullText"></p></details>
+        <details id="sourceDetails" hidden><summary id="sourceLabel"></summary><div id="sources"></div></details>
+      </div>
+    </details>
+  </div>
+  <div class="progress" id="barWrap"><i id="bar"></i></div>
+  <div class="art" id="picture" role="img"></div>
+  <div class="panel storyPanel">
+    <p id="words" aria-live="off"></p>
+    <div class="playback">
+      <button id="sharedRead" class="primary" hidden></button>
+      <audio id="audio" controls preload="metadata"></audio><div id="storyPlayback"><button id="storyPlay">▶ تشغيل</button><button id="storyReplay">↻ أعد الاستماع</button><button id="storyStop">■ إيقاف</button></div>
+    </div>
+    <button id="storyEffects" aria-pressed="true">أصوات التشجيع</button><div id="status" role="status"></div>
+    <div class="controls"><button id="prev"></button><button class="primary" id="next"></button></div>
+  </div>
+  <div class="panel hidden" id="question" role="dialog" aria-modal="true"></div>
+</section></main><script type="module" src="./stories.js?release=116"></script></html>

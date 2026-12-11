@@ -1,0 +1,1346 @@
+[
+  {
+    "id": "hare",
+    "title": {
+      "ar": "الْأَرْنَبُ وَالسُّلَحْفَاةُ",
+      "en": "The Hare and the Tortoise"
+    },
+    "panels": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "pages": [
+      [
+        "الْأَرْنَبُ وَالسُّلَحْفَاةُ.  فِي غَابَةٍ جَمِيلَةٍ، كَانَ أَرْنَبٌ سَرِيعٌ يَفْخَرُ بِسُرْعَتِهِ. رَأَى سُلَحْفَاةً تَمْشِي بِبُطْءٍ، فَقَالَ: أَنَا أَسْرَعُ مِنْكِ!",
+        "One sunny morning, a hare raced across a meadow. He saw a tortoise taking slow, steady steps. “Would you like to race?” he asked."
+      ],
+      [
+        "قَالَتِ السُّلَحْفَاةُ: لِنَتَسَابَقْ إِلَى الشَّجَرَةِ الْكَبِيرَةِ. ضَحِكَ الْأَرْنَبُ، ثُمَّ انْطَلَقَ بِسُرْعَةٍ. أَمَّا السُّلَحْفَاةُ، فَبَدَأَتْ رِحْلَتَهَا خُطْوَةً خُطْوَةً.",
+        "The tortoise smiled. “Yes! We can each go at our own pace.” They stood beside a tree. Ready, steady… go!"
+      ],
+      [
+        "تَقَدَّمَ الْأَرْنَبُ كَثِيرًا، وَقَالَ: لَدَيَّ وَقْتٌ لِلرَّاحَةِ! جَلَسَ تَحْتَ شَجَرَةٍ، وَأَغْمَضَ عَيْنَيْهِ، ثُمَّ نَامَ.",
+        "The hare ran far ahead. Looking back, he saw the tortoise in the distance. “There is time for a little nap,” he thought, and curled up beneath a tree."
+      ],
+      [
+        "وَاصَلَتِ السُّلَحْفَاةُ الْمَشْيَ. لَمْ تَتَوَقَّفْ، وَلَمْ تَيْأَسْ. كُلُّ خُطْوَةٍ صَغِيرَةٍ كَانَتْ تُقَرِّبُهَا مِنَ الْهَدَفِ.",
+        "And the tortoise? She kept going. One little step, then another. When she felt tired, she took a breath and carried on."
+      ],
+      [
+        "اسْتَيْقَظَ الْأَرْنَبُ فَجْأَةً. رَأَى السُّلَحْفَاةَ قُرْبَ الشَّجَرَةِ الْكَبِيرَةِ، فَرَكَضَ بِأَقْصَى سُرْعَتِهِ. وَلَكِنَّهُ وَصَلَ مُتَأَخِّرًا!",
+        "The hare woke with a start. “The race!” He dashed towards the finish. But the tortoise was already there! “Well done,” he said. “You never gave up.”"
+      ],
+      [
+        "وَصَلَتِ السُّلَحْفَاةُ أَوَّلًا! فَرِحَتْ حَيَوَانَاتُ الْغَابَةِ، وَقَالَ الْأَرْنَبُ: أَحْسَنْتِ! تَعَلَّمْتُ أَنَّ الْمُثَابَرَةَ تَقُودُ إِلَى النَّجَاحِ.",
+        "“I just kept trying,” said the tortoise. They decided to play again and treat each other kindly. You can learn that way too: one little step at a time."
+      ]
+    ],
+    "question": {
+      "ar": "مَا الَّذِي سَاعَدَ السُّلَحْفَاةَ عَلَى الْوُصُولِ؟",
+      "en": "What helped the tortoise finish?"
+    },
+    "answers": {
+      "ar": [
+        "وَاصَلَتِ الْمَشْيَ خُطْوَةً خُطْوَةً",
+        "نَامَتْ تَحْتَ الشَّجَرَةِ"
+      ],
+      "en": [
+        "She kept taking steps",
+        "She slept under a tree"
+      ]
+    },
+    "correct": 0,
+    "atlas": "hare-scenes.webp",
+    "sfx": [
+      [
+        {
+          "file": "leaves.wav",
+          "at": 0.25
+        }
+      ],
+      [
+        {
+          "file": "steps.wav",
+          "at": 0.48
+        }
+      ],
+      [
+        {
+          "file": "steps.wav",
+          "at": 0.18
+        },
+        {
+          "file": "sleep.wav",
+          "at": 0.65
+        }
+      ],
+      [
+        {
+          "file": "steps.wav",
+          "at": 0.35
+        }
+      ],
+      [
+        {
+          "file": "steps.wav",
+          "at": 0.25
+        },
+        {
+          "file": "sparkle.wav",
+          "at": 0.72
+        }
+      ],
+      [
+        {
+          "file": "applause.wav",
+          "at": 0.3
+        }
+      ]
+    ],
+    "category": "fables"
+  },
+  {
+    "id": "lion",
+    "title": {
+      "ar": "الْأَسَدُ وَالْفَأْرُ",
+      "en": "The Lion and the Mouse"
+    },
+    "panels": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "pages": [
+      [
+        "فِي غَابَةٍ خَضْرَاءَ، نَامَ أَسَدٌ تَحْتَ شَجَرَةٍ. وَكَانَ فَأْرٌ صَغِيرٌ يَرْكُضُ بَيْنَ الْأَوْرَاقِ. سَمِعَ الْأَسَدُ حَفِيفَهَا، فَفَتَحَ عَيْنَيْهِ.",
+        "Once upon a time, in a green forest, a lion rested beneath a tree. A tiny mouse scurried through the leaves. Rustle, rustle! The lion opened one eye."
+      ],
+      [
+        "تَوَقَّفَ الْفَأْرُ وَقَالَ: آسِفٌ، لَمْ أَقْصِدْ إِيقَاظَكَ. ابْتَسَمَ الْأَسَدُ وَقَالَ: لَا بَأْسَ، يَا صَدِيقِي. اِنْتَبِهْ وَأَنْتَ تَرْكُضُ.",
+        "The mouse stopped. “Sorry! I did not mean to wake you.” The lion smiled. “That is all right. Take care as you run.”"
+      ],
+      [
+        "قَالَ الْفَأْرُ: شُكْرًا لِطِيبَتِكَ. لَعَلِّي أُسَاعِدُكَ يَوْمًا! تَعَجَّبَ الْأَسَدُ، ثُمَّ قَالَ: يَسْتَطِيعُ كُلٌّ مِنَّا أَنْ يُسَاعِدَ بِطَرِيقَتِهِ.",
+        "“Thank you for being kind,” said the mouse. “Perhaps I can help you one day!” The lion was surprised. “Everyone has something they can do,” he replied."
+      ],
+      [
+        "بَعْدَ أَيَّامٍ، عَلِقَ الْأَسَدُ فِي شَبَكَةٍ قَدِيمَةٍ بَيْنَ الْأَشْجَارِ. لَمْ يَسْتَطِعِ الْخُرُوجَ، فَنَادَى طَالِبًا الْمُسَاعَدَةَ. سَمِعَهُ الْفَأْرُ وَأَسْرَعَ إِلَيْهِ.",
+        "A few days later, the lion became tangled in an old rope net. He could not get free. “Can anyone help?” he called. The little mouse heard him and hurried over."
+      ],
+      [
+        "قَالَ الْفَأْرُ: أَنَا هُنَا! وَبَدَأَ يَقْرِضُ الْحِبَالَ بِأَسْنَانِهِ الصَّغِيرَةِ. قَطَعَ حَبْلًا بَعْدَ حَبْلٍ، حَتَّى انْفَتَحَتِ الشَّبَكَةُ وَخَرَجَ الْأَسَدُ بِأَمَانٍ.",
+        "“I am here!” said the mouse. He carefully nibbled the ropes with his tiny teeth. One rope, then another. The net opened, and the lion stepped out safely."
+      ],
+      [
+        "قَالَ الْأَسَدُ: شُكْرًا يَا صَدِيقِي! أَنْتَ صَغِيرٌ، وَلَكِنَّ مُسَاعَدَتَكَ عَظِيمَةٌ. وَمُنْذُ ذَلِكَ الْيَوْمِ أَصْبَحَا صَدِيقَيْنِ. فَالْمُسَاعَدَةُ لَا تَعْتَمِدُ عَلَى الْحَجْمِ، بَلْ عَلَى الْمَحَبَّةِ وَالْمُحَاوَلَةِ.",
+        "“Thank you, my friend!” said the lion. “You may be small, but your help was wonderful.” From then on, they were friends. Kindness comes in every size."
+      ]
+    ],
+    "question": {
+      "ar": "كَيْفَ سَاعَدَ الْفَأْرُ الْأَسَدَ؟",
+      "en": "How did the mouse help the lion?"
+    },
+    "answers": {
+      "ar": [
+        "قَرَضَ حِبَالَ الشَّبَكَةِ",
+        "اخْتَبَأَ بَعِيدًا"
+      ],
+      "en": [
+        "He nibbled the ropes",
+        "He hid far away"
+      ]
+    },
+    "correct": 0,
+    "atlas": "lion-scenes.webp",
+    "sfx": [
+      [
+        {
+          "file": "leaves.wav",
+          "at": 0.2
+        }
+      ],
+      [
+        {
+          "file": "leaves.wav",
+          "at": 0.2
+        }
+      ],
+      [
+        {
+          "file": "sparkle.wav",
+          "at": 0.75
+        }
+      ],
+      [
+        {
+          "file": "rope.wav",
+          "at": 0.25
+        },
+        {
+          "file": "steps.wav",
+          "at": 0.65
+        }
+      ],
+      [
+        {
+          "file": "rope.wav",
+          "at": 0.25
+        },
+        {
+          "file": "rope.wav",
+          "at": 0.55
+        },
+        {
+          "file": "sparkle.wav",
+          "at": 0.85
+        }
+      ],
+      [
+        {
+          "file": "sparkle.wav",
+          "at": 0.25
+        }
+      ]
+    ],
+    "category": "fables"
+  },
+  {
+    "id": "shepherd",
+    "title": {
+      "ar": "الرَّاعِي وَالذِّئْبُ",
+      "en": "The Shepherd and the Wolf"
+    },
+    "panels": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "pages": [
+      [
+        "فِي قَرْيَةٍ صَغِيرَةٍ، كَانَ وَلَدٌ يَرْعَى الْخِرَافَ فَوْقَ التَّلِّ. كَانَتِ الْخِرَافُ تَأْكُلُ الْعُشْبَ، وَهُوَ يَشْعُرُ بِالْمَلَلِ. فَكَّرَ فِي لُعْبَةٍ، وَلَكِنَّهَا لَمْ تَكُنْ فِكْرَةً جَيِّدَةً.",
+        "In a little village, a young shepherd watched the sheep on a hill. The sheep munched the grass, but he felt bored. He thought of a game. It was not a very kind game."
+      ],
+      [
+        "نَادَى: ذِئْبٌ! ذِئْبٌ! أَسْرَعَ أَهْلُ الْقَرْيَةِ لِمُسَاعَدَتِهِ، وَلَكِنَّهُمْ لَمْ يَجِدُوا ذِئْبًا. ضَحِكَ الْوَلَدُ، فَحَزِنَ النَّاسُ وَقَالُوا: لَقَدْ جِئْنَا لِنُسَاعِدَكَ.",
+        "“Wolf! Wolf!” he called. The villagers hurried up the hill to help. But there was no wolf. The boy laughed. The villagers felt upset. “We came because we wanted to help you.”"
+      ],
+      [
+        "بَعْدَ قَلِيلٍ، كَرَّرَ الْوَلَدُ النِّدَاءَ. جَاءَ النَّاسُ مَرَّةً أُخْرَى، وَلَمْ يَجِدُوا شَيْئًا. قَالَتْ إِحْدَى أَهْلِ الْقَرْيَةِ: عِنْدَمَا تَطْلُبُ الْمُسَاعَدَةَ، يَجِبُ أَنْ تَقُولَ الْحَقِيقَةَ.",
+        "Later, he called out again. Once more, the villagers came and found nothing wrong. One neighbour said gently, “When you ask for help, it is important to tell the truth.”"
+      ],
+      [
+        "وَفِي يَوْمٍ، ظَهَرَ ذِئْبٌ بَعِيدٌ عِنْدَ طَرَفِ الْحَقْلِ. خَافَ الْوَلَدُ، فَجَمَعَ الْخِرَافَ فِي الْحَظِيرَةِ وَأَغْلَقَ الْبَوَّابَةَ، ثُمَّ نَادَى طَالِبًا الْمُسَاعَدَةَ بِصِدْقٍ.",
+        "One day, a wolf appeared at the edge of the field. The boy felt frightened. He guided the sheep into their pen and closed the gate. Then he called for help, this time for real."
+      ],
+      [
+        "رَآهُ جَارُهُ، فَنَادَى الْكِبَارَ. وَقَفُوا بِجَانِبِ الْحَظِيرَةِ، فَابْتَعَدَ الذِّئْبُ وَبَقِيَتِ الْخِرَافُ بِأَمَانٍ. قَالَ الْوَلَدُ: أَنَا آسِفٌ، لَقَدْ أَخْطَأْتُ عِنْدَمَا خَدَعْتُكُمْ.",
+        "A neighbour saw him and called the other grown-ups. They stood beside the pen, and the wolf went away. The sheep were safe. “I am sorry,” said the boy. “I was wrong to trick you.”"
+      ],
+      [
+        "قَالَ أَهْلُ الْقَرْيَةِ: أَحْسَنْتَ بِقَوْلِ الْحَقِيقَةِ وَطَلَبِ الْمُسَاعَدَةِ. نَسْتَعِيدُ الثِّقَةَ بِالصِّدْقِ فِي أَقْوَالِنَا وَأَفْعَالِنَا. وَمُنْذُ ذَلِكَ الْيَوْمِ، اخْتَارَ الْوَلَدُ الصِّدْقَ.",
+        "“We are glad you told the truth and asked for help,” said the villagers. “We rebuild trust by being honest in what we say and do.” From that day on, the boy chose to tell the truth."
+      ]
+    ],
+    "question": {
+      "ar": "مَاذَا نَفْعَلُ عِنْدَمَا نَحْتَاجُ إِلَى الْمُسَاعَدَةِ؟",
+      "en": "What should we do when we need help?"
+    },
+    "answers": {
+      "ar": [
+        "نَقُولُ الْحَقِيقَةَ وَنَطْلُبُ الْمُسَاعَدَةَ",
+        "نَخْتَلِقُ حِكَايَةً"
+      ],
+      "en": [
+        "Tell the truth and ask for help",
+        "Make up a story"
+      ]
+    },
+    "correct": 0,
+    "atlas": "shepherd-scenes.webp",
+    "sfx": [
+      [
+        {
+          "file": "leaves.wav",
+          "at": 0.2
+        }
+      ],
+      [
+        {
+          "file": "steps.wav",
+          "at": 0.3
+        }
+      ],
+      [
+        {
+          "file": "steps.wav",
+          "at": 0.25
+        }
+      ],
+      [
+        {
+          "file": "steps.wav",
+          "at": 0.25
+        },
+        {
+          "file": "gate.wav",
+          "at": 0.65
+        }
+      ],
+      [
+        {
+          "file": "steps.wav",
+          "at": 0.2
+        },
+        {
+          "file": "gate.wav",
+          "at": 0.6
+        }
+      ],
+      [
+        {
+          "file": "applause.wav",
+          "at": 0.65
+        }
+      ]
+    ],
+    "category": "fables"
+  },
+  {
+    "id": "crow",
+    "title": {
+      "ar": "الْغُرَابُ وَالْإِبْرِيقُ",
+      "en": "The Crow and the Pitcher"
+    },
+    "category": "fables",
+    "panels": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "atlas": "crow-scenes.webp",
+    "pages": [
+      [
+        "فِي يَوْمٍ دَافِئٍ، كَانَ غُرَابٌ صَغِيرٌ يَبْحَثُ عَنِ الْمَاءِ. طَارَ فَوْقَ الْحَدِيقَةِ حَتَّى رَأَى إِبْرِيقًا بِجَانِبِ شَجَرَةٍ.",
+        "On a warm day, a little crow was looking for water. He flew over a garden and spotted a pitcher beside a tree."
+      ],
+      [
+        "نَظَرَ إِلَى دَاخِلِ الْإِبْرِيقِ. كَانَ فِيهِ مَاءٌ، وَلَكِنَّهُ بَعِيدٌ فِي الْقَاعِ! حَاوَلَ أَنْ يَصِلَ إِلَيْهِ بِمِنْقَارِهِ، فَلَمْ يَسْتَطِعْ.",
+        "He peered inside. There was water, but it was far down! He tried to reach it with his beak, but could not."
+      ],
+      [
+        "وَقَفَ الْغُرَابُ يُفَكِّرُ بَدَلًا مِنَ الِاسْتِسْلَامِ. رَأَى حَصَوَاتٍ صَغِيرَةً عَلَى الْأَرْضِ، فَخَطَرَتْ لَهُ فِكْرَةٌ.",
+        "Instead of giving up, the crow paused to think. He noticed small pebbles on the ground. He had an idea."
+      ],
+      [
+        "حَمَلَ حَصَاةً وَأَلْقَاهَا فِي الْإِبْرِيقِ، ثُمَّ أَلْقَى حَصَاةً أُخْرَى. بَدَأَ الْمَاءُ يَرْتَفِعُ شَيْئًا فَشَيْئًا.",
+        "He dropped a pebble into the pitcher. Plop! Then another. Little by little, the water began to rise."
+      ],
+      [
+        "وَاصَلَ الْغُرَابُ عَمَلَهُ بِهُدُوءٍ، حَتَّى اقْتَرَبَ الْمَاءُ مِنْ فَوْهَةِ الْإِبْرِيقِ. أَصْبَحَ يَسْتَطِيعُ الشُّرْبَ! لَقَدْ صَنَعَتْ فِكْرَةٌ صَغِيرَةٌ فَرْقًا كَبِيرًا.",
+        "He kept going until the water was near the top. Now he could drink! A little idea had made a big difference."
+      ],
+      [
+        "اسْتَرَاحَ الْغُرَابُ تَحْتَ الشَّجَرَةِ. عِنْدَمَا نُوَاجِهُ مُشْكِلَةً، يُمْكِنُنَا أَنْ نَهْدَأَ وَنُفَكِّرَ وَنُجَرِّبَ طَرِيقَةً أُخْرَى.",
+        "The crow rested beneath the tree. When we meet a problem, we can pause, think, and try another way."
+      ]
+    ],
+    "question": {
+      "ar": "مَا الَّذِي جَعَلَ الْمَاءَ يَرْتَفِعُ؟",
+      "en": "What made the water rise?"
+    },
+    "answers": {
+      "ar": [
+        "الْحَصَوَاتُ",
+        "أَوْرَاقُ الشَّجَرَةِ"
+      ],
+      "en": [
+        "The pebbles",
+        "The leaves"
+      ]
+    },
+    "correct": 0,
+    "sfx": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "sceneBriefs": [
+      "small friendly black crow flies over garden and sees clay pitcher",
+      "crow peers into tall clay pitcher with little water low inside, cutaway view",
+      "crow studies small pebbles scattered on ground",
+      "crow drops pebble into pitcher and water rises, cutaway",
+      "crow drinks water now near pitcher rim",
+      "crow rests happily under leafy tree beside pitcher"
+    ]
+  },
+  {
+    "id": "hen",
+    "title": {
+      "ar": "الدَّجَاجَةُ وَحَبَّةُ الْقَمْحِ",
+      "en": "The Little Hen and the Wheat"
+    },
+    "category": "fables",
+    "panels": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "atlas": "hen-scenes.webp",
+    "pages": [
+      [
+        "وَجَدَتْ دَجَاجَةٌ صَغِيرَةٌ حَبَّةَ قَمْحٍ بِجَانِبِ الْمَزْرَعَةِ. فَكَّرَتْ فِي زِرَاعَتِهَا، وَطَلَبَتْ مِنْ أَصْدِقَائِهَا مُسَاعَدَتَهَا.",
+        "A little hen found a grain of wheat beside the farm. She decided to plant it and asked her friends to help."
+      ],
+      [
+        "فِي الْبِدَايَةِ، كَانَ أَصْدِقَاؤُهَا مَشْغُولِينَ بِاللَّعِبِ. زَرَعَتِ الدَّجَاجَةُ الْحَبَّةَ وَسَقَتْهَا، وَوَاصَلَتِ الْعِنَايَةَ بِهَا كُلَّ يَوْمٍ.",
+        "At first, her friends were busy playing. The hen planted the grain, watered it, and cared for it each day."
+      ],
+      [
+        "كَبُرَتِ النَّبْتَةُ، وَأَصْبَحَتْ سَنَابِلَ ذَهَبِيَّةً. رَأَى أَصْدِقَاؤُهَا جُهْدَهَا، فَقَالُوا إِنَّهُمْ يُرِيدُونَ الْمُشَارَكَةَ فِي الْعَمَلِ.",
+        "The plant grew into golden wheat. Her friends saw how much work she had done and offered to join in."
+      ],
+      [
+        "جَمَعُوا الْقَمْحَ مَعًا. حَمَلَ أَحَدُهُمُ السَّلَّةَ، وَسَاعَدَ آخَرُ فِي الطَّحْنِ، وَجَهَّزَتِ الدَّجَاجَةُ الدَّقِيقَ.",
+        "Together they gathered the wheat. One friend carried the basket, another helped with the grinding, and the hen prepared the flour."
+      ],
+      [
+        "عَجَنُوا الْخُبْزَ، وَسَاعَدَهُمُ الْكِبَارُ عِنْدَ الْفُرْنِ. انْتَشَرَتْ رَائِحَةٌ جَمِيلَةٌ، وَفَرِحَ الْجَمِيعُ بِمَا صَنَعُوهُ مَعًا.",
+        "They mixed the dough, and a grown-up helped at the oven. A lovely smell filled the room. Everyone was proud of their work."
+      ],
+      [
+        "جَلَسَ الْأَصْدِقَاءُ يَتَقَاسَمُونَ الْخُبْزَ. وَتَعَلَّمُوا أَنَّ الْمُشَارَكَةَ لَا تَكُونُ فِي الطَّعَامِ فَقَطْ، بَلْ تَكُونُ أَيْضًا فِي الْجُهْدِ وَالْمُسَاعَدَةِ.",
+        "They sat down to share the bread. They had learned that sharing means helping with the work as well as enjoying the result."
+      ]
+    ],
+    "question": {
+      "ar": "مَا الَّذِي جَعَلَ الْعَمَلَ أَسْهَلَ؟",
+      "en": "What made the work easier?"
+    },
+    "answers": {
+      "ar": [
+        "تَعَاوَنَ الْأَصْدِقَاءُ",
+        "تَرَكَ كُلُّ وَاحِدٍ الْعَمَلَ"
+      ],
+      "en": [
+        "Helping each other",
+        "Leaving all the work"
+      ]
+    },
+    "correct": 0,
+    "sfx": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "sceneBriefs": [
+      "small friendly reddish brown hen finds wheat grain near farmhouse",
+      "hen waters tiny green wheat sprout while cat and duck play in background",
+      "golden wheat grows, duck and cat offer to help hen",
+      "hen duck cat gather wheat into basket near small flour mill",
+      "hen duck cat prepare dough with adult farm animal helping at safe oven",
+      "hen duck cat share fresh bread at cozy table"
+    ]
+  },
+  {
+    "id": "ant",
+    "title": {
+      "ar": "النَّمْلَةُ وَالِاسْتِعْدَادُ لِلشِّتَاءِ",
+      "en": "The Ant Gets Ready for Winter"
+    },
+    "category": "fables",
+    "panels": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "atlas": "ant-scenes.webp",
+    "pages": [
+      [
+        "فِي الصَّيْفِ، كَانَتْ نَمْلَةٌ صَغِيرَةٌ تَجْمَعُ الطَّعَامَ لِبَيْتِهَا. كَانَتْ تَعْمَلُ قَلِيلًا، ثُمَّ تَسْتَرِيحُ قَلِيلًا، وَتُوَاصِلُ عَمَلَهَا.",
+        "In summer, a little ant gathered food for her home. She worked for a while, took a rest, and carried on."
+      ],
+      [
+        "كَانَ صَدِيقُهَا الْجَرَادُ يُحِبُّ الْغِنَاءَ وَاللَّعِبَ. طَلَبَتْ مِنْهُ النَّمْلَةُ أَنْ يُفَكِّرَ أَيْضًا فِي الْأَيَّامِ الْبَارِدَةِ.",
+        "Her friend the grasshopper loved to sing and play. The ant reminded him to think about the colder days too."
+      ],
+      [
+        "جَمَعَا حُبُوبًا صَغِيرَةً، وَرَتَّبَاهَا فِي مَكَانٍ جَافٍّ. وَاكْتَشَفَ الْجَرَادُ أَنَّ التَّعَاوُنَ يَجْعَلُ الْعَمَلَ أَسْرَعَ.",
+        "They gathered little seeds and stored them in a dry place. The grasshopper discovered that working together made the job easier."
+      ],
+      [
+        "بَرَدَ الْهَوَاءُ، وَبَدَأَتْ أَوْرَاقُ الشَّجَرِ تَتَسَاقَطُ. عَادَ الصَّدِيقَانِ إِلَى الْبَيْتِ، وَمَعَهُمَا طَعَامٌ يَكْفِيهِمَا.",
+        "The air grew cooler, and the leaves began to fall. The friends went home with food safely stored away."
+      ],
+      [
+        "فِي يَوْمٍ مُمْطِرٍ، جَلَسَا فِي الدِّفْءِ يَتَقَاسَمَانِ الطَّعَامَ. وَفَرِحَا لِأَنَّهُمَا اسْتَعَدَّا قَبْلَ أَنْ يَتَغَيَّرَ الطَّقْسُ.",
+        "On a rainy day, they sat warmly indoors and shared a meal. They were glad they had prepared before the weather changed."
+      ],
+      [
+        "وَبَعْدَ الْعَمَلِ، حَانَ وَقْتُ الْغِنَاءِ وَاللَّعِبِ. نَسْتَطِيعُ تَنْظِيمَ يَوْمِنَا: وَقْتٌ لِلْمَسْؤُولِيَّةِ، وَوَقْتٌ لِلرَّاحَةِ وَالْمَرَحِ.",
+        "After their work, there was time for songs and games. We can make room in our day for responsibility, rest, and fun."
+      ]
+    ],
+    "question": {
+      "ar": "كَيْفَ اسْتَعَدَّ الصَّدِيقَانِ لِلْبَرْدِ؟",
+      "en": "How did they prepare for the cold?"
+    },
+    "answers": {
+      "ar": [
+        "خَزَّنَا الطَّعَامَ فِي مَكَانٍ جَافٍّ",
+        "رَمَيَا الطَّعَامَ"
+      ],
+      "en": [
+        "They stored food in a dry place",
+        "They threw the food away"
+      ]
+    },
+    "correct": 0,
+    "sfx": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "sceneBriefs": [
+      "cute small brown ant carries seed in sunny meadow",
+      "friendly green grasshopper sings beside ant in summer meadow",
+      "ant and grasshopper work together storing seeds in cozy burrow",
+      "autumn leaves fall while ant and grasshopper carry last basket home",
+      "rain outside window cozy burrow ant and grasshopper share meal",
+      "ant and grasshopper play music and dance in warm burrow after work"
+    ]
+  },
+  {
+    "id": "goldilocks",
+    "title": {
+      "ar": "ذَهَبِيَّةُ الشَّعْرِ وَالدِّبَبَةُ الثَّلَاثَةُ",
+      "en": "Goldilocks and the Three Bears"
+    },
+    "panels": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "pages": [
+      [
+        "عَاشَتْ ثَلَاثَةُ دِبَبَةٍ فِي بَيْتٍ صَغِيرٍ قُرْبَ الْغَابَةِ. وَضَعُوا الْحَسَاءَ فِي ثَلَاثَةِ أَوْعِيَةٍ، ثُمَّ خَرَجُوا لِلنُّزْهَةِ حَتَّى يَبْرُدَ الطَّعَامُ.",
+        "Three bears lived in a little house near the forest. They poured soup into three bowls, then went for a walk while their meal cooled."
+      ],
+      [
+        "مَرَّتْ فَتَاةٌ ذَهَبِيَّةُ الشَّعْرِ بِالْبَيْتِ. طَرَقَتِ الْبَابَ، فَلَمْ يُجِبْ أَحَدٌ. كَانَ الْبَابُ مَفْتُوحًا، فَدَخَلَتْ دُونَ إِذْنٍ. وَكَانَ ذَلِكَ خَطَأً.",
+        "A girl with golden hair came by. She knocked, but nobody answered. The door was open, so she stepped inside without permission. That was a mistake."
+      ],
+      [
+        "رَأَتِ الْفَتَاةُ ثَلَاثَةَ أَوْعِيَةٍ. كَانَ الْحَسَاءُ فِي الْأَوَّلِ سَاخِنًا جِدًّا، وَفِي الثَّانِي بَارِدًا جِدًّا. أَمَّا الثَّالِثُ فَكَانَ دَافِئًا، فَأَكَلَتْ مِنْهُ.",
+        "She found three bowls. The first soup was much too hot, and the second was much too cold. The third was pleasantly warm, and she ate some."
+      ],
+      [
+        "جَرَّبَتِ الْفَتَاةُ الْكَرَاسِيَّ الثَّلَاثَةَ. جَلَسَتْ عَلَى الْكُرْسِيِّ الصَّغِيرِ، فَانْكَسَرَ! ثُمَّ شَعَرَتْ بِالنُّعَاسِ، فَاسْتَلْقَتْ عَلَى السَّرِيرِ الصَّغِيرِ وَنَامَتْ.",
+        "Next she tried the three chairs. She sat on the little chair, and it broke! Then she felt sleepy, lay down on the little bed, and fell asleep."
+      ],
+      [
+        "عَادَتِ الدِّبَبَةُ، فَرَأَتِ الْأَوْعِيَةَ وَالْكُرْسِيَّ الْمَكْسُورَ. وَفِي غُرْفَةِ النَّوْمِ، وَجَدَتِ الْفَتَاةَ. اسْتَيْقَظَتْ، وَقَالَتْ: أَنَا آسِفَةٌ، دَخَلْتُ دُونَ إِذْنٍ.",
+        "The bears returned and saw the bowls and the broken chair. In the bedroom they found the girl. She woke up and said, “I am sorry. I came in without permission.”"
+      ],
+      [
+        "عَادَتِ الْفَتَاةُ إِلَى أَهْلِهَا، ثُمَّ رَجَعَتْ مَعَهُمْ لِلِاعْتِذَارِ وَإِصْلَاحِ الْكُرْسِيِّ. تَعَلَّمَتْ أَنْ تَسْتَأْذِنَ، وَأَنْ تَحْتَرِمَ بُيُوتَ الْآخَرِينَ وَأَشْيَاءَهُمْ.",
+        "The girl went home to her family. Together they returned to apologize and help repair the chair. She learned to ask permission and to respect other people’s homes and belongings."
+      ]
+    ],
+    "question": {
+      "ar": "مَاذَا يَجِبُ أَنْ نَفْعَلَ قَبْلَ دُخُولِ بَيْتِ غَيْرِنَا؟",
+      "en": "What should we do before entering someone else’s home?"
+    },
+    "answers": {
+      "ar": [
+        "نَسْتَأْذِنُ وَنَنْتَظِرُ الْإِجَابَةَ",
+        "نَدْخُلُ دُونَ إِذْنٍ"
+      ],
+      "en": [
+        "Ask permission and wait for an answer",
+        "Go inside without permission"
+      ]
+    },
+    "correct": 0,
+    "atlas": "goldilocks-scenes.webp",
+    "sfx": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "category": "fables",
+    "sceneBriefs": [
+      "Three friendly brown bears: large father, medium mother, small cub, in cozy forest cottage kitchen setting three bowls of soup on wooden table before a walk. Consistent characters and no text.",
+      "Young girl with golden curly hair and simple blue dress gently knocking at cottage open door. Three bears absent; forest flowers around porch. Clearly one girl, no text.",
+      "Golden-haired girl at wooden table with three different-sized soup bowls, steam only from large hot bowl, small bowl at her place. Cozy friendly scene, no text.",
+      "Small wooden chair with one loose broken leg in foreground, girl peacefully asleep under blanket in smallest of three beds visible behind in cottage sleeping corner. No injury, no text.",
+      "Three friendly bears in bedroom discover golden-haired girl sitting awake on small bed, hands together apologetically. Bears look surprised but gentle, never menacing. No text.",
+      "Girl with parent helping bear family repair little wooden chair outside sunny cottage; safe hand tools handled by adults, cub watches happily. Warm reconciliation. No text."
+    ],
+    "sources": [
+      {
+        "label": "The Story of the Three Bears — traditional tale",
+        "url": "https://en.wikisource.org/wiki/English_Fairy_Tales/The_Story_of_the_Three_Bears",
+        "supports": "Public-domain three-bears folk-tale structure and three sizes, as collected by Joseph Jacobs (1890); girl character from later nineteenth-century public-domain tradition."
+      }
+    ],
+    "researchNotes": "Original gentle retelling, not copied from a modern adaptation. Soup used in place of porridge for familiar Arabic vocabulary. Apology and adult-assisted repair are a new safe ending; never presents entering a stranger’s house as acceptable."
+  },
+  {
+    "id": "duckling",
+    "title": {
+      "ar": "فَرْخُ الْبَطِّ الْمُخْتَلِفُ",
+      "en": "The Ugly Duckling"
+    },
+    "panels": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "pages": [
+      [
+        "فَقَسَتْ بُيُوضُ بَطَّةٍ قُرْبَ الْبُحَيْرَةِ. خَرَجَتْ فِرَاخٌ صَفْرَاءُ صَغِيرَةٌ، ثُمَّ خَرَجَ مِنَ الْبَيْضَةِ الْكَبِيرَةِ فَرْخٌ رَمَادِيٌّ. كَانَ أَكْبَرَ مِنْ إِخْوَتِهِ وَمُخْتَلِفًا عَنْهُمْ.",
+        "Beside a lake, a duck’s eggs began to hatch. Out came little yellow ducklings. Last of all, a bigger gray chick emerged from the large egg. He looked different from the others."
+      ],
+      [
+        "سَخِرَتْ بَعْضُ طُيُورِ الْمَزْرَعَةِ مِنْ شَكْلِهِ، فَحَزِنَ الْفَرْخُ. لَمْ يَكُنْ يَسْتَحِقُّ هَذَا الْكَلَامَ؛ فَلِكُلِّ طَائِرٍ شَكْلُهُ الْخَاصُّ، وَكُلُّهُمْ يَسْتَحِقُّونَ اللُّطْفَ.",
+        "Some farm birds teased him about his looks, and the little chick felt sad. He did not deserve their unkind words. Every bird looks a little different, and every bird deserves kindness."
+      ],
+      [
+        "ابْتَعَدَ الْفَرْخُ عَنِ الْمَزْرَعَةِ، وَوَصَلَ إِلَى بُحَيْرَةٍ هَادِئَةٍ. رَأَى طُيُورًا بَيْضَاءَ كَبِيرَةً تَطِيرُ فَوْقَ الْمَاءِ. أُعْجِبَ بِهَا، وَلَمْ يَعْرِفْ أَنَّهَا مِنْ نَوْعِهِ.",
+        "The chick wandered away to a quiet lake. Over the water flew large white birds. He watched them with wonder, not knowing they were the same kind of bird as he was."
+      ],
+      [
+        "جَاءَ الشِّتَاءُ، وَبَرَدَ الْهَوَاءُ. بَحَثَ الْفَرْخُ عَنْ مَكَانٍ مَحْمِيٍّ بَيْنَ الْقَصَبِ. مَرَّتِ الْأَيَّامُ، وَكَانَ يَكْبُرُ وَيَقْوَى شَيْئًا فَشَيْئًا.",
+        "Winter came, and the air turned cold. The young bird found a sheltered place among the reeds. As the days passed, he slowly grew bigger and stronger."
+      ],
+      [
+        "عَادَ الرَّبِيعُ، وَامْتَلَأَتِ الْبُحَيْرَةُ بِالنُّورِ. نَظَرَ الطَّائِرُ إِلَى انْعِكَاسِهِ فِي الْمَاءِ. لَقَدْ أَصْبَحَ بَجَعَةً بَيْضَاءَ! لَمْ يَكُنْ فَرْخَ بَطٍّ، بَلْ فَرْخَ بَجَعٍ.",
+        "Spring returned and filled the lake with light. The young bird looked at his reflection. He had grown into a white swan! He had never been a duckling at all, but a young swan."
+      ],
+      [
+        "اقْتَرَبَتْ مِنْهُ طُيُورُ الْبَجَعِ، وَسَبَحَتْ مَعَهُ. شَعَرَ بِالْفَرَحِ وَالْأَمَانِ. وَتَذَكَّرَ أَنَّ اخْتِلَافَ الشَّكْلِ لَيْسَ عَيْبًا، وَأَنَّ اللُّطْفَ حَقٌّ لِلْجَمِيعِ.",
+        "The other swans came close and swam beside him. He felt happy and safe. Looking different had never been a fault. Kindness belongs to everyone, whatever they look like."
+      ]
+    ],
+    "question": {
+      "ar": "كَيْفَ نُعَامِلُ مَنْ يَخْتَلِفُ عَنَّا فِي الشَّكْلِ؟",
+      "en": "How should we treat someone who looks different from us?"
+    },
+    "answers": {
+      "ar": [
+        "نُعَامِلُهُ بِلُطْفٍ وَاحْتِرَامٍ",
+        "نَسْخَرُ مِنْ شَكْلِهِ"
+      ],
+      "en": [
+        "With kindness and respect",
+        "By teasing them about their looks"
+      ]
+    },
+    "correct": 0,
+    "atlas": "duckling-scenes.webp",
+    "sfx": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "category": "fables",
+    "sceneBriefs": [
+      "Mother duck beside nest by lake, several small yellow ducklings and one larger fluffy gray cygnet emerging from large egg. Gray cygnet gentle and appealing, never grotesque. No text.",
+      "Gray cygnet at edge of friendly farmyard looking sad, a few yellow ducklings and chickens in background looking toward him, no aggressive action. Gentle emotional storybook mood. No text.",
+      "Gray cygnet standing among reeds on calm lake shore, gazing upward at three elegant white swans flying across sky. Clearly swans with long curved necks, not pelicans. No text.",
+      "Gray cygnet slightly older sheltered in dry reeds beside wintry lake, light snow outside shelter, peaceful safe composition. No suffering, injury, or freezing-water peril. No text.",
+      "Spring lake with flowers: young bird now white swan with long curved neck looking at clear swan reflection in water, a few soft gray feathers remain. No text.",
+      "Several white swans swimming together on bright spring lake, protagonist included warmly at center, gentle smiles and flowering reeds. No transformation magic or text."
+    ],
+    "sources": [
+      {
+        "label": "Hans Christian Andersen — The Ugly Duckling (1843)",
+        "url": "https://en.wikisource.org/wiki/Andersen%27s_Fairy_Tales/The_Ugly_Duckling",
+        "supports": "Public-domain Andersen story: gray chick in duck brood, rejection, winter, spring reflection, recognition as a swan."
+      }
+    ],
+    "researchNotes": "Original shortened child-friendly retelling of public-domain story. Arabic title uses “different duckling” rather than calling a childlike character ugly. Moral explicitly affirms kindness before and after appearance changes; avoids implying beauty is required for acceptance. Swan visual identity must use long neck, not pelican bill."
+  },
+  {
+    "id": "foxgrapes",
+    "title": {
+      "ar": "الثَّعْلَبُ وَالْعِنَبُ",
+      "en": "The Fox and the Grapes"
+    },
+    "panels": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "pages": [
+      [
+        "كَانَ ثَعْلَبٌ يَتَجَوَّلُ فِي الْبُسْتَانِ. رَأَى عَنَاقِيدَ عِنَبٍ تَتَدَلَّى مِنْ عَرِيشَةٍ عَالِيَةٍ.",
+        "A fox wandered into an orchard. He spotted bunches of grapes hanging from a tall vine."
+      ],
+      [
+        "نَظَرَ الثَّعْلَبُ إِلَى الْعِنَبِ، وَقَالَ: يَبْدُو لَذِيذًا! سَأُحَاوِلُ أَنْ أَصِلَ إِلَيْهِ.",
+        "The fox looked up. “Those grapes look delicious! I will try to reach them.”"
+      ],
+      [
+        "وَقَفَ عَلَى أَطْرَافِ أَصَابِعِهِ، وَمَدَّ قَائِمَتَهُ. لَكِنَّ الْعِنَبَ كَانَ أَعْلَى مِنْهُ.",
+        "He stood on tiptoe and stretched out a paw. The grapes were still too high."
+      ],
+      [
+        "قَفَزَ الثَّعْلَبُ مَرَّةً، ثُمَّ قَفَزَ مَرَّةً أُخْرَى. تَعِبَ، وَلَمْ يَصِلْ إِلَى الْعِنَبِ.",
+        "The fox jumped once, and then again. He grew tired, but the grapes remained out of reach."
+      ],
+      [
+        "جَلَسَ يَسْتَرِيحُ، ثُمَّ قَالَ: لَعَلَّ هَذَا الْعِنَبَ حَامِضٌ! وَلَكِنَّهُ لَمْ يَتَذَوَّقْهُ أَصْلًا.",
+        "He sat down to rest. “Those grapes are probably sour!” he said, even though he had never tasted them."
+      ],
+      [
+        "مَشَى الثَّعْلَبُ بَعِيدًا. نَحْنُ نَتَعَلَّمُ أَلَّا نَعِيبَ شَيْئًا لِأَنَّنَا لَمْ نَحْصُلْ عَلَيْهِ.",
+        "The fox walked away. We can learn to be honest about disappointment, without putting down what we could not have."
+      ]
+    ],
+    "question": {
+      "ar": "هَلْ تَذَوَّقَ الثَّعْلَبُ الْعِنَبَ؟",
+      "en": "Did the fox taste the grapes?"
+    },
+    "answers": {
+      "ar": [
+        "لَا، لَمْ يَصِلْ إِلَيْهِ",
+        "نَعَمْ، أَكَلَهُ كُلَّهُ"
+      ],
+      "en": [
+        "No, he could not reach them",
+        "Yes, he ate them all"
+      ]
+    },
+    "correct": 0,
+    "atlas": "foxgrapes-scenes.webp",
+    "category": "fables",
+    "readingMode": "shared",
+    "narrationPending": true,
+    "sfx": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": "seed",
+    "title": {
+      "ar": "الْبَذْرَةُ الصَّغِيرَةُ",
+      "en": "The Little Seed"
+    },
+    "panels": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "pages": [
+      [
+        "وَجَدَتْ لَيْلَى بَذْرَةً صَغِيرَةً. وَضَعَتْهَا فِي كَفِّهَا، وَقَالَتْ: مَاذَا سَتُصْبِحِينَ؟",
+        "Layla found a tiny seed. She held it in her palm. “What will you become?” she wondered."
+      ],
+      [
+        "حَفَرَتْ حُفْرَةً صَغِيرَةً فِي التُّرَابِ. وَضَعَتِ الْبَذْرَةَ بِلُطْفٍ، ثُمَّ غَطَّتْهَا.",
+        "She made a small hole in the soil. She gently planted the seed and covered it."
+      ],
+      [
+        "سَقَتْهَا بِقَلِيلٍ مِنَ الْمَاءِ. قَالَتْ: سَأَعْتَنِي بِكِ كُلَّ يَوْمٍ! وَأَشْرَقَتِ الشَّمْسُ.",
+        "She watered it a little. “I will care for you every day!” she said as the sun shone."
+      ],
+      [
+        "بَعْدَ أَيَّامٍ، ظَهَرَتْ نَبْتَةٌ خَضْرَاءُ! فَرِحَتْ لَيْلَى، وَاقْتَرَبَتْ لِتَرَى الْوَرَقَتَيْنِ الصَّغِيرَتَيْنِ.",
+        "A few days later, a green shoot appeared! Layla smiled and looked closely at its two tiny leaves."
+      ],
+      [
+        "كَبُرَتِ النَّبْتَةُ، وَكَثُرَتْ أَوْرَاقُهَا. كَانَتْ لَيْلَى تَسْقِيهَا وَتَتْرُكُ لَهَا مَكَانًا فِي ضَوْءِ الشَّمْسِ.",
+        "The plant grew taller and made more leaves. Layla watered it and made sure it had sunlight."
+      ],
+      [
+        "تَفَتَّحَتْ زَهْرَةٌ صَفْرَاءُ جَمِيلَةٌ! احْتَفَلَتْ لَيْلَى مَعَ نَمْنَمَ. بِالصَّبْرِ وَالْعِنَايَةِ، تَكْبُرُ الْأَشْيَاءُ الْجَمِيلَةُ.",
+        "A beautiful yellow sunflower opened! Layla celebrated with Namnam. Patience and care help lovely things grow."
+      ]
+    ],
+    "question": {
+      "ar": "مَاذَا تَحْتَاجُ النَّبْتَةُ لِتَنْمُوَ؟",
+      "en": "What does a plant need to grow?"
+    },
+    "answers": {
+      "ar": [
+        "مَاءً وَضَوْءَ الشَّمْسِ",
+        "أَنْ نَضَعَهَا فِي صُنْدُوقٍ مُظْلِمٍ"
+      ],
+      "en": [
+        "Water and sunlight",
+        "A closed dark box"
+      ]
+    },
+    "correct": 0,
+    "atlas": "seed-scenes.webp",
+    "category": "fables",
+    "readingMode": "shared",
+    "narrationPending": true,
+    "sfx": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": "sharing",
+    "title": {
+      "ar": "بَدْرٌ وَبُرْجُ الْأَصْدِقَاءِ",
+      "en": "Badr and the Friendship Tower"
+    },
+    "pages": [
+      [
+        "بَنَى الدُّبُّ بَدْرٌ بُرْجًا مِنَ الْمُكَعَّبَاتِ. جَاءَتْ لُولُو السُّلَحْفَاةُ لِتَلْعَبَ مَعَهُ.",
+        "Badr the bear was building a tower. Lulu the turtle came to play."
+      ],
+      [
+        "قَالَتْ لُولُو: هَلْ أَلْعَبُ مَعَكَ؟ ضَمَّ بَدْرٌ الْمُكَعَّبَاتِ، وَقَالَ: أُرِيدُ أَنْ أَبْنِيَ وَحْدِي.",
+        "“May I play too?” asked Lulu. Badr held the blocks close. “I want to build alone.”"
+      ],
+      [
+        "مَالَ الْبُرْجُ وَسَقَطَ عَلَى الْبِسَاطِ. حَزِنَ بَدْرٌ. قَالَتْ لُولُو: لِنُجَرِّبْ قَاعِدَةً أَوْسَعَ!",
+        "The tower tipped onto the soft mat. Badr felt sad. “Let us try a wider base,” said Lulu."
+      ],
+      [
+        "أَعْطَتْ لُولُو بَدْرًا مُكَعَّبًا أَصْفَرَ كَبِيرًا. ابْتَسَمَ وَقَالَ: شُكْرًا! هَيَّا نَبْنِي مَعًا.",
+        "Lulu offered a big yellow block. Badr smiled. “Thank you! Let us build together.”"
+      ],
+      [
+        "وَضَعَ بَدْرٌ مُكَعَّبًا أَحْمَرَ، وَأَضَافَتْ لُولُو مُكَعَّبًا أَزْرَقَ. كَبُرَ بُرْجُهُمَا وَثَبَتَ.",
+        "Badr added a red block. Lulu added a blue block. Their tower grew tall and steady."
+      ],
+      [
+        "أَصْبَحَ الْبُرْجُ قَلْعَةً جَمِيلَةً! قَالَ بَدْرٌ: الْمُشَارَكَةُ تَجْعَلُ اللَّعِبَ أَجْمَلَ. وَضَحِكَ الصَّدِيقَانِ.",
+        "The tower became a lovely castle! “Sharing makes playtime happier,” said Badr. Both friends laughed."
+      ]
+    ],
+    "question": {
+      "ar": "كَيْفَ بَنَى الصَّدِيقَانِ قَلْعَةً جَمِيلَةً؟",
+      "en": "How did the friends build their castle?"
+    },
+    "answers": {
+      "ar": [
+        "بِإِخْفَاءِ الْمُكَعَّبَاتِ",
+        "بِالْمُشَارَكَةِ وَالتَّعَاوُنِ"
+      ],
+      "en": [
+        "By hiding the blocks",
+        "By sharing and helping"
+      ]
+    },
+    "correct": 1,
+    "panels": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "atlas": "sharing-scenes.webp",
+    "category": "fables",
+    "sfx": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "origin": "Original Namnam story",
+    "suggestedAge": "3–6",
+    "narrator": {
+      "ar": "ar-EG-SalmaNeural",
+      "en": "en-US-JennyNeural"
+    }
+  },
+  {
+    "id": "turns",
+    "title": {
+      "ar": "لُولُو تَنْتَظِرُ دَوْرَهَا",
+      "en": "Lulu Takes Her Turn"
+    },
+    "pages": [
+      [
+        "ذَهَبَتْ لُولُو السُّلَحْفَاةُ وَرِيرِي الْأَرْنَبُ إِلَى الْحَدِيقَةِ. رَأَيَا زَحْلِيقَةً صَفْرَاءَ جَمِيلَةً.",
+        "Lulu the turtle and Riri the rabbit went to the playground. They saw a lovely yellow slide."
+      ],
+      [
+        "وَصَلَ رِيرِي إِلَى السُّلَّمِ أَوَّلًا. أَرَادَتْ لُولُو أَنْ تَصْعَدَ أَيْضًا، ثُمَّ تَوَقَّفَتْ لَحْظَةً.",
+        "Riri reached the steps first. Lulu wanted to climb too, but she stopped for a moment."
+      ],
+      [
+        "قَالَتْ لُولُو: سَأَنْتَظِرُ دَوْرِي هُنَا. وَقَفَتْ عِنْدَ الزَّهْرَةِ، وَانْزَلَقَ رِيرِي بِفَرَحٍ.",
+        "“I will wait for my turn here,” said Lulu. She stood by the flower marker while Riri slid down."
+      ],
+      [
+        "ابْتَعَدَ رِيرِي عَنْ أَسْفَلِ الزَّحْلِيقَةِ. قَالَ: تَفَضَّلِي يَا لُولُو! أَمْسَكَتِ الدِّرَابْزِينَ وَصَعِدَتْ بِهُدُوءٍ.",
+        "Riri moved away from the bottom. “Your turn, Lulu!” She held the rail and climbed carefully."
+      ],
+      [
+        "جَلَسَتْ لُولُو وَانْزَلَقَتْ، وَقَدَمَاهَا إِلَى الْأَمَامِ. انْتَظَرَ رِيرِي بَعِيدًا عَنِ الزَّحْلِيقَةِ، وَابْتَسَمَ.",
+        "Lulu sat and slid down, feet first. Riri waited clear of the slide and smiled."
+      ],
+      [
+        "قَالَتْ لُولُو: مَرَّةٌ لَكَ وَمَرَّةٌ لِي! صَفَّقَ الصَّدِيقَانِ. عِنْدَمَا نَنْتَظِرُ دَوْرَنَا، نَفْرَحُ جَمِيعًا.",
+        "“A turn for you and a turn for me!” said Lulu. The friends cheered. Taking turns made both of them happy."
+      ]
+    ],
+    "question": {
+      "ar": "مَاذَا نَفْعَلُ عِنْدَمَا يَلْعَبُ صَدِيقُنَا أَوَّلًا؟",
+      "en": "What do we do when a friend goes first?"
+    },
+    "answers": {
+      "ar": [
+        "نَنْتَظِرُ دَوْرَنَا",
+        "نَدْفَعُ صَدِيقَنَا"
+      ],
+      "en": [
+        "Wait for our turn",
+        "Push our friend"
+      ]
+    },
+    "correct": 0,
+    "panels": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "atlas": "turns-scenes.webp",
+    "category": "fables",
+    "sfx": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "origin": "Original Namnam story",
+    "suggestedAge": "3–6",
+    "narrator": {
+      "ar": "ar-EG-SalmaNeural",
+      "en": "en-US-JennyNeural"
+    }
+  },
+  {
+    "id": "tidy",
+    "title": {
+      "ar": "فِلْفِلٌ يُرَتِّبُ أَلْعَابَهُ",
+      "en": "Filfil Tidies His Toys"
+    },
+    "pages": [
+      [
+        "لَعِبَ الْفِيلُ فِلْفِلٌ بِالْكُرَةِ وَالْمُكَعَّبَاتِ. ثُمَّ قَلَّبَ صُوَرَ كِتَابَيْنِ عَلَى الْبِسَاطِ.",
+        "Filfil the elephant played with his ball and blocks. Then he looked at two picture books on the rug."
+      ],
+      [
+        "أَرَادَ فِلْفِلٌ أَنْ يَرْسُمَ، لَكِنَّ الْأَلْعَابَ مَلَأَتِ الْأَرْضَ. قَالَ: أَحْتَاجُ إِلَى مَكَانٍ أَمْشِي فِيهِ.",
+        "Filfil wanted to draw, but toys covered the floor. “I need a clear place to walk,” he said."
+      ],
+      [
+        "جَاءَ صَدِيقُهُ بَدْرٌ بِسَلَّةٍ. قَالَ: نَجْمَعُ كُلَّ نَوْعٍ وَحْدَهُ! ابْتَسَمَ فِلْفِلٌ وَبَدَأَ يُسَاعِدُهُ.",
+        "His friend Badr brought a basket. “Let us put each kind of toy together!” Filfil smiled and helped."
+      ],
+      [
+        "وَضَعَ فِلْفِلٌ الْمُكَعَّبَاتِ فِي السَّلَّةِ الْخَضْرَاءِ. صَارَتْ مُرَتَّبَةً، وَسَهْلَةَ الْعُثُورِ عَلَيْهَا.",
+        "Filfil put the blocks in the green basket. Now they were together and easy to find."
+      ],
+      [
+        "وَضَعَ بَدْرٌ الْكُرَةَ فِي سَلَّتِهَا. وَرَتَّبَ فِلْفِلٌ الْكُتُبَ عَلَى الرَّفِّ الصَّغِيرِ.",
+        "Badr put the ball in its basket. Filfil placed the books on the low shelf."
+      ],
+      [
+        "أَصْبَحَتِ الْغُرْفَةُ مُرَتَّبَةً! جَلَسَ الصَّدِيقَانِ لِيَرْسُمَا. قَالَ فِلْفِلٌ: بَعْدَ اللَّعِبِ، نُعِيدُ أَلْعَابَنَا إِلَى مَكَانِهَا.",
+        "The room was tidy! The friends sat down to draw. “After playing, we put our toys away,” said Filfil."
+      ]
+    ],
+    "question": {
+      "ar": "أَيْنَ نَضَعُ أَلْعَابَنَا بَعْدَ اللَّعِبِ؟",
+      "en": "Where do our toys go after playing?"
+    },
+    "answers": {
+      "ar": [
+        "فِي كُلِّ مَكَانٍ",
+        "أَمَامَ الْبَابِ",
+        "فِي الْمَكَانِ الْمُخَصَّصِ لَهَا"
+      ],
+      "en": [
+        "All over the room",
+        "In front of the door",
+        "In their own places"
+      ]
+    },
+    "correct": 2,
+    "panels": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "atlas": "tidy-scenes.webp",
+    "category": "fables",
+    "sfx": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "origin": "Original Namnam story",
+    "suggestedAge": "3–6",
+    "narrator": {
+      "ar": "ar-EG-SalmaNeural",
+      "en": "en-US-JennyNeural"
+    }
+  },
+  {
+    "id": "calm",
+    "title": {
+      "ar": "مِيمُو يَتَعَلَّمُ الْهُدُوءَ",
+      "en": "Mimo Learns to Calm Down"
+    },
+    "pages": [
+      [
+        "جَلَسَ الْقِرْدُ مِيمُو لِيَرْسُمَ شَمْسًا. كَانَ يَخْتَارُ أَلْوَانَهُ بِفَرَحٍ.",
+        "Mimo the monkey sat down to draw a sun. He happily chose his colours."
+      ],
+      [
+        "انْزَلَقَ الْقَلَمُ الْأَحْمَرُ، فَظَهَرَ خَطٌّ لَمْ يُرِدْهُ. شَعَرَ مِيمُو بِالضِّيقِ، وَتَوَقَّفَ عَنِ الرَّسْمِ.",
+        "His red crayon slipped and made an unwanted line. Mimo felt upset and stopped drawing."
+      ],
+      [
+        "جَلَسَ بَدْرٌ بِجَانِبِهِ وَقَالَ: أَفْهَمُ شُعُورَكَ. هَيَّا نَأْخُذُ نَفَسًا بَطِيئًا، كَأَنَّنَا نَشُمُّ زَهْرَةً.",
+        "Badr sat beside him. “I understand. Let us take a slow breath, as if we are smelling a flower.”"
+      ],
+      [
+        "أَخَذَ مِيمُو نَفَسًا هَادِئًا، ثُمَّ أَخْرَجَهُ بِبُطْءٍ. اسْتَرْخَى جِسْمُهُ، وَصَارَ مُسْتَعِدًّا لِلْكَلَامِ.",
+        "Mimo took a gentle breath and let it out slowly. His body relaxed, and he felt ready to talk."
+      ],
+      [
+        "قَالَ مِيمُو: أُرِيدُ أَنْ أُحَاوِلَ مِنْ جَدِيدٍ. هَلْ تُعْطِينِي وَرَقَةً أُخْرَى؟ نَاوَلَهُ بَدْرٌ الْوَرَقَةَ.",
+        "“I want to try again. May I have another sheet?” asked Mimo. Badr handed him some paper."
+      ],
+      [
+        "رَسَمَ مِيمُو شَمْسًا مُبْتَسِمَةً. قَالَ: عِنْدَمَا أَنْزَعِجُ، أَتَوَقَّفُ وَأَتَنَفَّسُ، ثُمَّ أَطْلُبُ الْمُسَاعَدَةَ.",
+        "Mimo drew a smiling sun. “When I feel upset, I can pause, breathe, and ask for help,” he said."
+      ]
+    ],
+    "question": {
+      "ar": "مَاذَا سَاعَدَ مِيمُو عِنْدَمَا انْزَعَجَ؟",
+      "en": "What helped Mimo when he felt upset?"
+    },
+    "answers": {
+      "ar": [
+        "أَنْ يَتَنَفَّسَ بِهُدُوءٍ وَيَطْلُبَ الْمُسَاعَدَةَ",
+        "أَنْ يُلْقِيَ الْأَلْوَانَ عَلَى الْأَرْضِ"
+      ],
+      "en": [
+        "Breathing gently and asking for help",
+        "Throwing his crayons on the floor"
+      ]
+    },
+    "correct": 0,
+    "panels": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "atlas": "calm-scenes.webp",
+    "category": "fables",
+    "sfx": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "origin": "Original Namnam story",
+    "suggestedAge": "3–6",
+    "narrator": {
+      "ar": "ar-EG-SalmaNeural",
+      "en": "en-US-JennyNeural"
+    }
+  },
+  {
+    "id": "watercare",
+    "title": {
+      "ar": "دُودُو يَحْفَظُ الْمَاءَ",
+      "en": "Dodo Saves Water"
+    },
+    "pages": [
+      [
+        "غَسَلَتِ الْبَطَّةُ دُودُو جَنَاحَيْهَا بِالْمَاءِ وَالصَّابُونِ. كَانَتْ أُمُّهَا بِجَانِبِهَا تُسَاعِدُهَا.",
+        "Dodo the duck washed her wings with soap and water. Her mother stood nearby to help."
+      ],
+      [
+        "انْتَهَتْ دُودُو مِنَ الْغَسْلِ، وَأَمْسَكَتِ الْمِنْشَفَةَ. لَاحَظَتْ أَنَّ الْمَاءَ مَا زَالَ يَجْرِي مِنَ الصُّنْبُورِ.",
+        "Dodo finished washing and picked up her towel. She noticed that water was still running from the tap."
+      ],
+      [
+        "قَالَتِ الْأُمُّ بِلُطْفٍ: نُغْلِقُ الصُّنْبُورَ بَعْدَ الْغَسْلِ، لِنَحْفَظَ الْمَاءَ. نَظَرَتْ دُودُو إِلَى الْمِقْبَضِ.",
+        "“We turn off the tap after washing to save water,” Mother said gently. Dodo looked at the handle."
+      ],
+      [
+        "أَدَارَتْ دُودُو الْمِقْبَضَ، فَتَوَقَّفَ الْمَاءُ. ابْتَسَمَتْ وَقَالَتْ: سَأَتَذَكَّرُ إِغْلَاقَهُ بَعْدَ كُلِّ مَرَّةٍ!",
+        "Dodo turned the handle, and the water stopped. “I will remember to turn it off every time!” she said."
+      ],
+      [
+        "فِي الْحَدِيقَةِ، سَقَتْ دُودُو زَهْرَةً بِإِبْرِيقٍ صَغِيرٍ. اسْتَخْدَمَتْ مَاءً بِقَدْرِ مَا تَحْتَاجُ الزَّهْرَةُ.",
+        "In the garden, Dodo watered a flower with a small watering can. She used just enough water for the flower."
+      ],
+      [
+        "فَرِحَتْ دُودُو بِالزَّهْرَةِ الْجَمِيلَةِ. قَالَتِ الْأُمُّ: الْمَاءُ مُهِمٌّ لَنَا وَلِلنَّبَاتِ. نَسْتَخْدِمُهُ بِعِنَايَةٍ.",
+        "Dodo smiled at the lovely flower. “Water matters to us and to plants,” said Mother. “We use it with care.”"
+      ]
+    ],
+    "question": {
+      "ar": "مَاذَا نَفْعَلُ بِالصُّنْبُورِ بَعْدَ الْغَسْلِ؟",
+      "en": "What do we do with the tap after washing?"
+    },
+    "answers": {
+      "ar": [
+        "نَتْرُكُهُ مَفْتُوحًا",
+        "نُغْلِقُهُ"
+      ],
+      "en": [
+        "Leave it running",
+        "Turn it off"
+      ]
+    },
+    "correct": 1,
+    "panels": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "atlas": "watercare-scenes.webp",
+    "category": "fables",
+    "sfx": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "origin": "Original Namnam story",
+    "suggestedAge": "3–6",
+    "narrator": {
+      "ar": "ar-EG-SalmaNeural",
+      "en": "en-US-JennyNeural"
+    }
+  },
+  {
+    "id": "foundcar",
+    "title": {
+      "ar": "سَامِي وَالسَّيَّارَةُ الضَّائِعَةُ",
+      "en": "Sami and the Lost Car"
+    },
+    "pages": [
+      [
+        "كَانَ الثَّعْلَبُ سَامِي يَتَمَشَّى فِي الْحَدِيقَةِ. رَأَى سَيَّارَةً حَمْرَاءَ صَغِيرَةً عَلَى الْعُشْبِ.",
+        "Sami the fox was walking in the park. He saw a little red toy car on the grass."
+      ],
+      [
+        "حَمَلَ سَامِي السَّيَّارَةَ وَنَظَرَ حَوْلَهُ. قَالَ: هَذِهِ لَيْسَتْ لِي. لَعَلَّ صَاحِبَهَا يَبْحَثُ عَنْهَا.",
+        "Sami picked up the car and looked around. “This is not mine. Someone may be looking for it,” he said."
+      ],
+      [
+        "ذَهَبَ سَامِي إِلَى الدُّبِّ الْمَسْؤُولِ عَنِ الْحَدِيقَةِ. قَالَ: وَجَدْتُ هَذِهِ السَّيَّارَةَ. هَلْ نَبْحَثُ عَنْ صَاحِبِهَا؟",
+        "Sami went to the bear who looked after the park. “I found this car. Can we find its owner?” he asked."
+      ],
+      [
+        "رَأَى سَامِي الْأَرْنَبَةَ نُورًا تَنْظُرُ تَحْتَ الْمَقْعَدِ. قَالَتْ نُورٌ: أَبْحَثُ عَنْ سَيَّارَتِي الْحَمْرَاءِ الصَّغِيرَةِ.",
+        "Sami saw Noor the bunny looking under a bench. “I am looking for my little red car,” Noor said."
+      ],
+      [
+        "أَعْطَى سَامِي السَّيَّارَةَ لِنُورٍ. فَرِحَتْ وَقَالَتْ: شُكْرًا يَا سَامِي! هَذِهِ سَيَّارَتِي، وَقَدْ وَجَدْتُهَا الْآنَ.",
+        "Sami gave Noor the car. “Thank you, Sami! This is my car. Now I have found it!” she said happily."
+      ],
+      [
+        "لَعِبَ سَامِي وَنُورٌ مَعًا. قَالَ سَامِي: عِنْدَمَا أَجِدُ شَيْئًا لَيْسَ لِي، أَطْلُبُ مُسَاعَدَةَ كَبِيرٍ لِإِعَادَتِهِ.",
+        "Sami and Noor played together. “When I find something that is not mine, I can ask a grown-up to help return it,” said Sami."
+      ]
+    ],
+    "question": {
+      "ar": "مَاذَا فَعَلَ سَامِي بِالسَّيَّارَةِ الَّتِي وَجَدَهَا؟",
+      "en": "What did Sami do with the car he found?"
+    },
+    "answers": {
+      "ar": [
+        "أَخْفَاهَا فِي حَقِيبَتِهِ",
+        "طَلَبَ الْمُسَاعَدَةَ وَأَعَادَهَا لِصَاحِبَتِهَا"
+      ],
+      "en": [
+        "He hid it in his bag",
+        "He asked for help and returned it"
+      ]
+    },
+    "correct": 1,
+    "panels": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "atlas": "foundcar-scenes.webp",
+    "category": "fables",
+    "sfx": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "origin": "Original Namnam story",
+    "suggestedAge": "3–6",
+    "narrator": {
+      "ar": "ar-EG-SalmaNeural",
+      "en": "en-US-JennyNeural"
+    }
+  },
+  {
+    "id": "newfriend",
+    "title": {
+      "ar": "فِيلُو يُرَحِّبُ بِصَدِيقٍ جَدِيدٍ",
+      "en": "Filo Welcomes a New Friend"
+    },
+    "pages": [
+      [
+        "وَقَفَتِ السُّلَحْفَاةُ تُوتُو عِنْدَ بَابِ الرَّوْضَةِ بِحَقِيبَتِهَا الزَّرْقَاءِ. كَانَ هَذَا أَوَّلَ يَوْمٍ لَهَا.",
+        "Toto the turtle stood at the classroom door with her blue backpack. It was her first day."
+      ],
+      [
+        "لَاحَظَ الْفِيلُ فِيلُو أَنَّهَا مُتَرَدِّدَةٌ. ابْتَسَمَ وَلَوَّحَ لَهَا وَقَالَ: أَهْلًا يَا تُوتُو! أَنَا فِيلُو.",
+        "Filo the elephant noticed she felt shy. He smiled and waved. “Hello, Toto! I am Filo,” he said."
+      ],
+      [
+        "قَالَ فِيلُو: هَلْ تُحِبِّينَ الْجُلُوسَ بِجَانِبِي؟ هُنَا مَقْعَدٌ لَكِ. ابْتَسَمَتْ تُوتُو وَجَلَسَتْ مَعَهُ.",
+        "“Would you like to sit beside me? There is a chair for you,” said Filo. Toto smiled and sat with him."
+      ],
+      [
+        "بَنَى فِيلُو وَتُوتُو بُرْجًا بِالْمُكَعَّبَاتِ. وَضَعَ فِيلُو مُكَعَّبًا، ثُمَّ وَضَعَتْ تُوتُو مُكَعَّبًا فَوْقَهُ.",
+        "Filo and Toto built a tower with blocks. Filo added a block, then Toto put another one on top."
+      ],
+      [
+        "مَالَ الْبُرْجُ وَتَنَاثَرَتِ الْمُكَعَّبَاتُ بِلُطْفٍ. ضَحِكَ الصَّدِيقَانِ وَقَالَا: هَيَّا نَبْنِيهِ مَرَّةً أُخْرَى!",
+        "The tower wobbled, and the blocks tumbled gently. The friends laughed. “Let us build it again!” they said."
+      ],
+      [
+        "فِي الْحَدِيقَةِ، عَرَّفَ فِيلُو تُوتُو إِلَى أَصْدِقَائِهِ. شَعَرَتْ تُوتُو بِالْفَرَحِ، وَقَالَتْ: أَحْبَبْتُ اللَّعِبَ مَعَكُمْ!",
+        "In the garden, Filo introduced Toto to his friends. Toto felt happy. “I loved playing with you!” she said."
+      ]
+    ],
+    "question": {
+      "ar": "كَيْفَ رَحَّبَ فِيلُو بِتُوتُو؟",
+      "en": "How did Filo welcome Toto?"
+    },
+    "answers": {
+      "ar": [
+        "ابْتَسَمَ وَدَعَاهَا لِلْجُلُوسِ وَاللَّعِبِ",
+        "تَرَكَهَا وَحْدَهَا عِنْدَ الْبَابِ"
+      ],
+      "en": [
+        "He smiled and invited her to sit and play",
+        "He left her alone at the door"
+      ]
+    },
+    "correct": 0,
+    "panels": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "atlas": "newfriend-scenes.webp",
+    "category": "fables",
+    "sfx": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "origin": "Original Namnam story",
+    "suggestedAge": "3–6",
+    "narrator": {
+      "ar": "ar-EG-SalmaNeural",
+      "en": "en-US-JennyNeural"
+    }
+  }
+]

@@ -1,0 +1,1 @@
+Current catalogue effects generated with ElevenLabs Sound Effects v2. Short, normalized for child-friendly playback. Synthetic interpretations; accuracy is reviewed rather than guaranteed. Historical field-recording attribution remains in ATTRIBUTION.md for archived assets only.

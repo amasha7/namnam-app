@@ -1,0 +1,19 @@
+{
+  "hare": ["fables"],
+  "lion": ["fables", "feelings"],
+  "shepherd": ["fables"],
+  "crow": ["fables", "clever"],
+  "hen": ["fables", "nature"],
+  "ant": ["fables", "nature"],
+  "goldilocks": ["fables", "daily"],
+  "duckling": ["fables", "feelings"],
+  "foxgrapes": ["fables", "feelings"],
+  "seed": ["nature"],
+  "sharing": ["feelings"],
+  "turns": ["feelings"],
+  "tidy": ["daily"],
+  "calm": ["feelings"],
+  "watercare": ["daily", "nature"],
+  "foundcar": ["daily", "clever"],
+  "newfriend": ["feelings"]
+}

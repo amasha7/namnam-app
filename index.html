@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="/namnam-app/">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <style>html,body{width:100%;height:100%;margin:0;overscroll-behavior:none;-webkit-text-size-adjust:100%;}input,textarea{font-size:18px!important;}flutter-view{touch-action:none;}</style>
+  <script>
+    window.namnamLandscape = async function(){
+      try { if (!document.fullscreenElement) await document.documentElement.requestFullscreen();
+        if (screen.orientation && screen.orientation.lock) await screen.orientation.lock('landscape');
+        return innerWidth > innerHeight;
+      } catch (_) { return false; }
+    };
+    window.namnamLeaveLandscape = function(){if(screen.orientation?.unlock)screen.orientation.unlock();if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});};
+    window.namnamResetZoom = function(){
+      if(window.namnamZoomResetting)return;window.namnamZoomResetting=true;
+      const v=document.querySelector('meta[name=viewport]');
+      const original='width=device-width, initial-scale=1.0, viewport-fit=cover';
+      if(v){v.setAttribute('content',original+', maximum-scale=1.0'); setTimeout(()=>v.setAttribute('content',original),250);}
+      if(document.activeElement && document.activeElement.blur)document.activeElement.blur();
+      window.scrollTo(0,0);
+      setTimeout(()=>{window.namnamZoomResetting=false;},300);
+    };
+    window.addEventListener('orientationchange',()=>window.namnamResetZoom());
+  </script>
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="نم نم — عالم من الألعاب التعليمية والكروت العربية والإنجليزية للأطفال">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="نم نم">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>نم نم | نكتشف ونتعلّم</title>
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <div id="namnam_boot" role="status" aria-live="polite">
+    <img src="assets/assets/art/home-nav-home.webp" width="88" height="88" alt="">
+    <h1 id="namnam_boot_title">نم نم</h1>
+    <p id="namnam_boot_status">نجهّز مغامرتك…</p>
+    <button id="namnam_boot_retry" hidden type="button">حاول مرة أخرى</button>
+  </div>
+  <style>
+    @font-face{font-family:namnamBoot;src:url('assets/assets/fonts/Tajawal-Bold.ttf')}
+    #namnam_boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:#fff8e6;color:#34303e;font-family:namnamBoot,system-ui;text-align:center;padding:24px;box-sizing:border-box;z-index:10000}
+    #namnam_boot h1{font-size:32px;color:#8550d8;margin:0}#namnam_boot p{font-size:18px;margin:0}#namnam_boot button{font:inherit;font-size:18px;min-height:48px;padding:10px 24px;border:0;border-radius:19px;background:#8550d8;color:white;cursor:pointer}#namnam_boot button[hidden]{display:none}
+  </style>
+  <script src="boot_status.js?release=116"></script>
+  <!--
+    You can customize the "flutter_bootstrap.js" script.
+    This is useful to provide a custom configuration to the Flutter loader
+    or to give the user feedback during the initialization process.
+
+    For more details:
+    * https://docs.flutter.dev/platform-integration/web/initialization
+  -->
+  <script src="profile_photo.js"></script>
+  <script src="flutter_bootstrap.js?release=116" async></script>
+</body>
+</html>

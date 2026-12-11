@@ -1,0 +1,10 @@
+{
+  "ar": {
+    "المس العدد الأكبر": "el_composed_compare_larger.mp3",
+    "المس العدد الأصغر": "el_composed_compare_smaller.mp3",
+    "اسحب العدد الأكبر": "el_composed_compare42_drag.mp3",
+    "قارن بين العددين. اختر: أصغر من، أكبر من، أو يساوي.": "el_composed_compare42_sign.mp3",
+    "رتّب من الأصغر إلى الأكبر": "el_ar_c44694f9962c95d4.mp3",
+    "قارن بين العددين. يساوي.": "el_composed_compare42_equal.mp3"
+  }
+}

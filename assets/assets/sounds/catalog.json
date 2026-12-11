@@ -1,0 +1,279 @@
+{
+  "dog": {
+    "id": "dog",
+    "file": "dog.mp3",
+    "source": "https://elevenlabs.io/sound-effects",
+    "model": "eleven_text_to_sound_v2",
+    "generation_id": "LXKbkk7Q4EzbtQhg987K",
+    "description": "Original AI-generated educational sound effect; not a field recording or human imitation.",
+    "sha256": "b2fbed5712ce126de64c55d3f68d2fde788dc8d9c66ec0aaf0808e6edcd2df3c",
+    "license": "Generated using the connected ElevenLabs account; ElevenLabs terms apply."
+  },
+  "cat": {
+    "id": "cat",
+    "file": "cat.mp3",
+    "source": "https://elevenlabs.io/sound-effects",
+    "model": "eleven_text_to_sound_v2",
+    "generation_id": "WtQy37UbsGX2fUrVqP3k",
+    "description": "Original AI-generated educational sound effect; not a field recording or human imitation.",
+    "sha256": "c463ed9f3856bd64fe13014680a33bf74b3566d0d4904f9c92431b8c4b501588",
+    "license": "Generated using the connected ElevenLabs account; ElevenLabs terms apply."
+  },
+  "cow": {
+    "id": "cow",
+    "file": "cow.mp3",
+    "source": "https://elevenlabs.io/sound-effects",
+    "model": "eleven_text_to_sound_v2",
+    "generation_id": "J5sj95mrv2yXD0Eb0ntt",
+    "description": "Original AI-generated educational sound effect; not a field recording or human imitation.",
+    "sha256": "beedafa2397dc9b296367f064b3e2f3fac578c61544895ccc16a4834fff609d4",
+    "license": "Generated using the connected ElevenLabs account; ElevenLabs terms apply."
+  },
+  "horse": {
+    "id": "horse",
+    "file": "horse.mp3",
+    "source": "https://elevenlabs.io/sound-effects",
+    "model": "eleven_text_to_sound_v2",
+    "generation_id": "qVuekN2OzoEmIqpMEe8T",
+    "description": "Original AI-generated educational sound effect; not a field recording or human imitation.",
+    "sha256": "b158a63ae05771f5302aba20101d76458bb2760f3a9a132f9fba38ad1c39f09d",
+    "license": "Generated using the connected ElevenLabs account; ElevenLabs terms apply."
+  },
+  "sheep": {
+    "id": "sheep",
+    "file": "sheep.mp3",
+    "source": "https://elevenlabs.io/sound-effects",
+    "model": "eleven_text_to_sound_v2",
+    "generation_id": "QzJxMgcymPNeA2CSYe3b",
+    "description": "Original AI-generated educational sound effect; not a field recording or human imitation.",
+    "sha256": "20aba7e9daeba8ffedf932e1f756d6e0e6e648fb6de24a7a770d9938b595bb7d",
+    "license": "Generated using the connected ElevenLabs account; ElevenLabs terms apply."
+  },
+  "goat": {
+    "id": "goat",
+    "file": "goat.mp3",
+    "source": "https://elevenlabs.io/sound-effects",
+    "model": "eleven_text_to_sound_v2",
+    "generation_id": "Jfpdc7TO1swj9TI5Pn2A",
+    "description": "Original AI-generated educational sound effect; not a field recording or human imitation.",
+    "sha256": "450d9edce5b883c8649c2a43cc12d9ca16736440d994cf1d6b243e4f27bd67f9",
+    "license": "Generated using the connected ElevenLabs account; ElevenLabs terms apply."
+  },
+  "pig": {
+    "id": "pig",
+    "file": "pig.mp3",
+    "source": "https://elevenlabs.io/sound-effects",
+    "model": "eleven_text_to_sound_v2",
+    "generation_id": "Ht0ZbJVLNXXMokWHdn4E",
+    "description": "Original AI-generated educational sound effect; not a field recording or human imitation.",
+    "sha256": "c3990123c74c3972be48538d9d4a324bcdcfe43842c72466e6f4b48bdb2c3476",
+    "license": "Generated using the connected ElevenLabs account; ElevenLabs terms apply."
+  },
+  "elephant": {
+    "id": "elephant",
+    "file": "elephant.mp3",
+    "source": "https://elevenlabs.io/sound-effects",
+    "model": "eleven_text_to_sound_v2",
+    "generation_id": "lyY8YKm1UXeEyjMuwx7p",
+    "description": "Original AI-generated educational sound effect; not a field recording or human imitation.",
+    "sha256": "2ffdb70fedb913245fc57bb57ac1a38fdcafdf05bbea5256dbdf402aa3c5f575",
+    "license": "Generated using the connected ElevenLabs account; ElevenLabs terms apply."
+  },
+  "wolf": {
+    "id": "wolf",
+    "file": "wolf.mp3",
+    "source": "https://elevenlabs.io/sound-effects",
+    "model": "eleven_text_to_sound_v2",
+    "generation_id": "ytmZkLeXMAZiRqg0i5jt",
+    "description": "Original AI-generated educational sound effect; not a field recording or human imitation.",
+    "sha256": "2aaef2cf159724ca5c744655c9a05611a02c40860cb3916aa2e9a546378e020f",
+    "license": "Generated using the connected ElevenLabs account; ElevenLabs terms apply."
+  },
+  "lion": {
+    "id": "lion",
+    "file": "lion.mp3",
+    "source": "https://elevenlabs.io/sound-effects",
+    "model": "eleven_text_to_sound_v2",
+    "generation_id": "kQLVuF3ggAawchy2zcvR",
+    "description": "Original AI-generated educational sound effect; not a field recording or human imitation.",
+    "sha256": "f28b047c8731d60541ba48d0a2b2cd8669cac43394295b9616023be7e5511b55",
+    "license": "Generated using the connected ElevenLabs account; ElevenLabs terms apply."
+  },
+  "rooster": {
+    "id": "rooster",
+    "file": "rooster.mp3",
+    "source": "https://elevenlabs.io/sound-effects",
+    "model": "eleven_text_to_sound_v2",
+    "generation_id": "Z4YRStdCQeypJQ7u3kp9",
+    "description": "Original AI-generated educational sound effect; not a field recording or human imitation.",
+    "sha256": "df1b7a2e90ebe59beddead6dcf933bf86c0192df77827adc17453f7f602b6779",
+    "license": "Generated using the connected ElevenLabs account; ElevenLabs terms apply."
+  },
+  "frog": {
+    "id": "frog",
+    "file": "frog.mp3",
+    "source": "https://elevenlabs.io/sound-effects",
+    "model": "eleven_text_to_sound_v2",
+    "generation_id": "Kna904gZHuARr8AnqDk5",
+    "description": "Original AI-generated educational sound effect; not a field recording or human imitation.",
+    "sha256": "aca203d535cd6ed126cc26e9f9075088e08950ced5eb1a5a5e3dc2735ddacf47",
+    "license": "Generated using the connected ElevenLabs account; ElevenLabs terms apply."
+  },
+  "goose": {
+    "id": "goose",
+    "file": "goose.mp3",
+    "source": "https://elevenlabs.io/sound-effects",
+    "model": "eleven_text_to_sound_v2",
+    "generation_id": "pmPn4nrGdnzzI5Lswj2E",
+    "description": "Original AI-generated educational sound effect; not a field recording or human imitation.",
+    "sha256": "1f7e9d034e7108405168650c73b03c7f9c72a9ffdc4dd6965d57be82a8483e25",
+    "license": "Generated using the connected ElevenLabs account; ElevenLabs terms apply."
+  },
+  "whale": {
+    "id": "whale",
+    "file": "whale.mp3",
+    "source": "https://elevenlabs.io/sound-effects",
+    "model": "eleven_text_to_sound_v2",
+    "generation_id": "ww7oJxz2iozoLpPvSm6J",
+    "description": "Original AI-generated educational sound effect; not a field recording or human imitation.",
+    "sha256": "2c30c0d92085c71738d305f86c8d084fdbcf5beff0f2d29df11c5591175e84ea",
+    "license": "Generated using the connected ElevenLabs account; ElevenLabs terms apply."
+  },
+  "dolphin": {
+    "id": "dolphin",
+    "file": "dolphin.mp3",
+    "source": "https://elevenlabs.io/sound-effects",
+    "model": "eleven_text_to_sound_v2",
+    "generation_id": "uligZ8dLjJTSumPe4zUZ",
+    "description": "Original AI-generated educational sound effect; not a field recording or human imitation.",
+    "sha256": "cbb9929ec5723a0c640f81b3d8f688e0d570f6406f1b6391a828a1ccde345c98",
+    "license": "Generated using the connected ElevenLabs account; ElevenLabs terms apply."
+  },
+  "bee": {
+    "id": "bee",
+    "file": "bee.mp3",
+    "source": "https://elevenlabs.io/sound-effects",
+    "model": "eleven_text_to_sound_v2",
+    "generation_id": "nLiWu6Iyu7Qdza2PVBo1",
+    "description": "Original AI-generated educational sound effect; not a field recording or human imitation.",
+    "sha256": "6a33bfc8fda78cd986e0896b6c043f423796d4386388aec0a5c7877374fbcaf1",
+    "license": "Generated using the connected ElevenLabs account; ElevenLabs terms apply."
+  },
+  "bird": {
+    "id": "bird",
+    "file": "bird.mp3",
+    "source": "https://elevenlabs.io/sound-effects",
+    "model": "eleven_text_to_sound_v2",
+    "generation_id": "J3toaiwZlE3F8xUYhBtx",
+    "description": "Original AI-generated educational sound effect; not a field recording or human imitation.",
+    "sha256": "6d5014c93f89c0790a655a4277cc5fb4b23c5dbc5da8be552015767dc4113147",
+    "license": "Generated using the connected ElevenLabs account; ElevenLabs terms apply."
+  },
+  "duck": {
+    "id": "duck",
+    "file": "duck.mp3",
+    "source": "https://elevenlabs.io/sound-effects",
+    "model": "eleven_text_to_sound_v2",
+    "generation_id": "bqB1HHFsrP906NuH6OCE",
+    "description": "Original AI-generated educational sound effect; not a field recording or human imitation.",
+    "sha256": "7a840916ed480806b99ea7c73ccd278d623719bac98bff01212a4016709e4c16",
+    "license": "Generated using the connected ElevenLabs account; ElevenLabs terms apply."
+  },
+  "owl": {
+    "id": "owl",
+    "file": "owl.mp3",
+    "source": "https://elevenlabs.io/sound-effects",
+    "model": "eleven_text_to_sound_v2",
+    "generation_id": "HJS8g4VqVpyrtcxB0q66",
+    "description": "Original AI-generated educational sound effect; not a field recording or human imitation.",
+    "sha256": "78d31d7ad9cce80883e6cee73d29c2c01682e96939736cfb0d8047bfb579bafb",
+    "license": "Generated using the connected ElevenLabs account; ElevenLabs terms apply."
+  },
+  "donkey": {
+    "id": "donkey",
+    "file": "donkey.mp3",
+    "source": "https://elevenlabs.io/sound-effects",
+    "model": "eleven_text_to_sound_v2",
+    "generation_id": "yRA0OctNjHZtKTiTLtBd",
+    "description": "Original AI-generated educational sound effect; not a field recording or human imitation.",
+    "sha256": "584044b44018323fdc90008913f4cd8f9e46ffe2ce3089ae42a4a130ec6df611",
+    "license": "Generated using the connected ElevenLabs account; ElevenLabs terms apply."
+  },
+  "chicken": {
+    "id": "chicken",
+    "file": "chicken.mp3",
+    "source": "https://elevenlabs.io/sound-effects",
+    "model": "eleven_text_to_sound_v2",
+    "generation_id": "Lop1nfr1pW9wbbkBq9gq",
+    "description": "Original AI-generated educational sound effect; not a field recording or human imitation.",
+    "sha256": "025eaf14320f4775faea65a2b74880775764c601b2198fe1362c87d7568f8ed4",
+    "license": "Generated using the connected ElevenLabs account; ElevenLabs terms apply."
+  },
+  "turkey": {
+    "id": "turkey",
+    "file": "turkey.mp3",
+    "source": "https://elevenlabs.io/sound-effects",
+    "model": "eleven_text_to_sound_v2",
+    "generation_id": "s96lKyZf9ziUD3kXoDE8",
+    "description": "Original AI-generated educational sound effect; not a field recording or human imitation.",
+    "sha256": "9a0b907d85b97b7aba3b3576de9214cee0aaaad1c02732fa84897b1124dc7fac",
+    "license": "Generated using the connected ElevenLabs account; ElevenLabs terms apply."
+  },
+  "toycar": {
+    "id": "toycar",
+    "file": "toycar.mp3",
+    "source": "https://elevenlabs.io/sound-effects",
+    "model": "eleven_text_to_sound_v2",
+    "generation_id": "D9EN1zePx41mGsNZRRZ3",
+    "description": "Original AI-generated educational sound effect; not a field recording or human imitation.",
+    "sha256": "21ccb2ec0655601f46f3c82a1712f41132cfc76d3e407504772b024e60d32d32",
+    "license": "Generated using the connected ElevenLabs account; ElevenLabs terms apply."
+  },
+  "ambulance": {
+    "id": "ambulance",
+    "file": "ambulance.mp3",
+    "source": "https://elevenlabs.io/sound-effects",
+    "model": "eleven_text_to_sound_v2",
+    "generation_id": "Sg0Y93RkfIs7bZpVnGAu",
+    "description": "Original AI-generated educational sound effect; not a field recording or human imitation.",
+    "sha256": "fe2eaabe82e947f931bf3d4bc197e19743d22b5f60193e2072a68f1f42408429",
+    "license": "Generated using the connected ElevenLabs account; ElevenLabs terms apply."
+  },
+  "train": {
+    "id": "train",
+    "file": "train.mp3",
+    "source": "https://elevenlabs.io/sound-effects",
+    "model": "eleven_text_to_sound_v2",
+    "generation_id": "aS0pkgEqLaD4kutq1QIh",
+    "description": "Original AI-generated educational sound effect; not a field recording or human imitation.",
+    "sha256": "b82741dc54175f20ef31f8c4221e664ca1694f9ed39555f46cf24ae5a276b208",
+    "license": "Generated using the connected ElevenLabs account; ElevenLabs terms apply."
+  },
+  "helicopter": {
+    "id": "helicopter",
+    "file": "helicopter.mp3",
+    "source": "https://elevenlabs.io/sound-effects",
+    "model": "eleven_text_to_sound_v2",
+    "generation_id": "RV6w3CJ1J7yxxu6WXPjX",
+    "description": "Original AI-generated educational sound effect; not a field recording or human imitation.",
+    "sha256": "40863f4797613345304373f0025a1eb71bee53d66f2d0163e95973eb4e80d4cf",
+    "license": "Generated using the connected ElevenLabs account; ElevenLabs terms apply."
+  },
+  "rain": {
+    "id": "rain",
+    "file": "rain.mp3",
+    "source": "https://elevenlabs.io/sound-effects",
+    "model": "eleven_text_to_sound_v2",
+    "generation_id": "PkNerV8MyHJUfFZmMRSm",
+    "description": "Original AI-generated educational sound effect; not a field recording or human imitation.",
+    "sha256": "02c7547cf0e5beea15fd67cd7341a54a79926dc48adb3aba139232ee56e24570",
+    "license": "Generated using the connected ElevenLabs account; ElevenLabs terms apply."
+  },
+  "yummy": {
+    "id": "yummy",
+    "file": "yummy.wav",
+    "source": "Original procedural audio created for Namnam",
+    "description": "Two warm closed-mouth hums with soft lip pops; a nonverbal tasting reaction, not synthesized speech or a voice clone.",
+    "license": "Original application asset"
+  }
+}
