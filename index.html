@@ -65,8 +65,10 @@
   <style>
     @font-face{font-family:namnamBoot;src:url('assets/assets/fonts/Baloo-Bold.ttf')}
     /* The same sky and scene the animated welcome page starts from, so the start is seamless. */
-    #namnam_boot{position:fixed;inset:0;overflow:hidden;background:linear-gradient(#0a6bdb,#1188f9 calc(100% - min(100vw,calc(100vh*529/925))*898/529),#5db2f2);font-family:namnamBoot,system-ui;text-align:center;z-index:10000;transition:opacity .25s}
-    #namnam_boot_plate{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:min(100vw,calc(100vh*529/925));aspect-ratio:529/898;height:auto}
+    #namnam_boot{position:fixed;inset:0;overflow:hidden;background:linear-gradient(#0a6bdb,#1188f9 calc(100% - 100vw*898/529),#5db2f2);font-family:namnamBoot,system-ui;text-align:center;z-index:10000;transition:opacity .25s}
+    #namnam_boot_plate{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:100vw;aspect-ratio:529/898;height:auto}
+    /* Wider screens fit the scene to the height, as the welcome page does. */
+    @media (min-aspect-ratio:5718/10000){#namnam_boot_plate{width:calc(100vh*529/1028)}}
     #namnam_boot_note{position:absolute;top:max(18px,env(safe-area-inset-top));left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;width:max-content;max-width:90vw}
     /* Words appear only when loading is slow or fails. */
     #namnam_boot_title{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);margin:0}
