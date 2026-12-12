@@ -52,6 +52,8 @@
 
   <title>نم نم | نكتشف ونتعلّم</title>
   <link rel="manifest" href="manifest.json">
+  <!-- The app's code starts downloading with the page, not after the loader. -->
+  <link rel="preload" href="main.dart.js?release=116" as="script" fetchpriority="high">
 </head>
 <body>
   <div id="namnam_boot" role="status" aria-live="polite">
