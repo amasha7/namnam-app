@@ -23,3 +23,6 @@ Same voice and model. el_ar_nw_00–20 (gentle: which number was chosen, try aga
 
 ## December 27: numbers, parts 2–4
 Same voice and model. el_ar_eq_add_AA_BB and el_ar_eq_subtract_AA_BB: the whole sum said joyfully after a right answer, one for each of the 160 sums and differences in «مغامرة الجمع» and «نطرح ونكتشف». el_ar_np_00–09: the instructions of «أكبر ولا أصغر؟», «طابق الرقم», «اسم العدد», «آحاد وعشرات», «قسّم بالتساوي», «عقارب الساعة» and «السوق الصغير», recorded again with feeling.
+
+## December 27: animals, and the «نكتشف» games
+Same voice and model. el_ar_dw_NN_ask/right/wrong: «أين …؟», «نعم! إنها …!» and «أوه… هذا …» for every picture of «نكتشف الحيوانات», «نكتشف الطعام», «نكتشف الألوان», «نكتشف الأشكال», «نكتشف جسمي» and «نكتشف عائلتي». el_ar_dx_*: the same for the forest animals. el_ar_mq_*: each matching game's own question; el_ar_mw_*: its gentle retry; el_ar_mr_*, el_ar_mt_* and el_ar_mh_*: one sentence for every right match that teaches the link («البقرة تعطينا الحليب!», «القطار يسير على السكة!», «نعم! إنه الفيل!»).
