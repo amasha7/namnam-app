@@ -2882,7 +2882,16 @@
     "أحسنت! توت": "el_ar_bw_09_right.mp3",
     "غلط: نجمة": "el_ar_bw_10_wrong.mp3",
     "صح: نجمة": "el_ar_bw_10_right.mp3",
-    "أحسنت! نجمة": "el_ar_bw_10_right.mp3"
+    "أحسنت! نجمة": "el_ar_bw_10_right.mp3",
+    "ابني معين زي النموذج": "el_ar_st_rhombus.mp3",
+    "ابني علامة زائد زي النموذج": "el_ar_st_plus.mp3",
+    "ابني فيونكة زي النموذج": "el_ar_st_bow.mp3",
+    "ابني قلب زي النموذج": "el_ar_st_heart.mp3",
+    "ابني سمكة زي النموذج": "el_ar_st_fish.mp3",
+    "ابني كأس زي النموذج": "el_ar_st_cup.mp3",
+    "علامة زائد": "el_ar_st_name_plus.mp3",
+    "فيونكة": "el_ar_st_name_bow.mp3",
+    "كأس": "el_ar_st_name_cup.mp3"
   },
   "en": {
     "A": "en_559aead08264d579.mp3",

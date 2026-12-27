@@ -29,3 +29,6 @@ Same voice and model. el_ar_dw_NN_ask/right/wrong: «أين …؟», «نعم! �
 
 ## December 27: colours, fruits and vegetables (first part)
 Same voice and model. el_ar_fv_NN_right/wrong («التفاحة… فاكهة!», «أوه… الطماطم من الخضار. ضعها في سلة الخضار!»), el_ar_cl_* (asking for and naming colours), el_ar_gc_* («ما لون التفاحة؟»), el_ar_pm_* («امزج الأحمر مع الأصفر…»), el_ar_bw_* (fruit and shape names in the books) and el_ar_in_* (lively instructions). The daily generation limit stopped this batch partway; the rest follows.
+
+## December 27: «ابني بالأعواد», the new shapes of its map
+Same Farida voice (6aXW46RTUz6Y2lkBGQ1a) and eleven_v4 model, one take each. el_ar_st_rhombus, el_ar_st_plus, el_ar_st_bow, el_ar_st_heart, el_ar_st_fish and el_ar_st_cup: «ابني … زي النموذج» for the six shapes new to the fifteen stages; el_ar_st_name_plus, el_ar_st_name_bow and el_ar_st_name_cup: the shape names «علامة زائد», «فيونكة» and «كأس». Trimmed like the other clips; no pitch or tempo change.
