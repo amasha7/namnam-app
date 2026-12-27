@@ -20,3 +20,6 @@ Rest of the letter games, same voice and model: el_ar_nb_* («نكوّن اسم�
 
 ## December 27: numbers, part 1 (counting and quantities)
 Same voice and model. el_ar_nw_00–20 (gentle: which number was chosen, try again) and el_ar_nr_00–20 (the number said brightly after a right answer, keyed «أحسنت! N»); el_ar_duck_01–20 (how many ducks to put in the pond, counted noun agreeing with the number); el_ar_dn_00–05 («أين العدد …؟»); el_ar_nj_* (every «قطار الأعداد» instruction, with the number for «قبل» and «بعد»); el_ar_nq_00–08 (counting instructions recorded again with feeling, replacing the flat ones).
+
+## December 27: numbers, parts 2–4
+Same voice and model. el_ar_eq_add_AA_BB and el_ar_eq_subtract_AA_BB: the whole sum said joyfully after a right answer, one for each of the 160 sums and differences in «مغامرة الجمع» and «نطرح ونكتشف». el_ar_np_00–09: the instructions of «أكبر ولا أصغر؟», «طابق الرقم», «اسم العدد», «آحاد وعشرات», «قسّم بالتساوي», «عقارب الساعة» and «السوق الصغير», recorded again with feeling.
