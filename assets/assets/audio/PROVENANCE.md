@@ -26,3 +26,6 @@ Same voice and model. el_ar_eq_add_AA_BB and el_ar_eq_subtract_AA_BB: the whole 
 
 ## December 27: animals, and the «نكتشف» games
 Same voice and model. el_ar_dw_NN_ask/right/wrong: «أين …؟», «نعم! إنها …!» and «أوه… هذا …» for every picture of «نكتشف الحيوانات», «نكتشف الطعام», «نكتشف الألوان», «نكتشف الأشكال», «نكتشف جسمي» and «نكتشف عائلتي». el_ar_dx_*: the same for the forest animals. el_ar_mq_*: each matching game's own question; el_ar_mw_*: its gentle retry; el_ar_mr_*, el_ar_mt_* and el_ar_mh_*: one sentence for every right match that teaches the link («البقرة تعطينا الحليب!», «القطار يسير على السكة!», «نعم! إنه الفيل!»).
+
+## December 27: colours, fruits and vegetables (first part)
+Same voice and model. el_ar_fv_NN_right/wrong («التفاحة… فاكهة!», «أوه… الطماطم من الخضار. ضعها في سلة الخضار!»), el_ar_cl_* (asking for and naming colours), el_ar_gc_* («ما لون التفاحة؟»), el_ar_pm_* («امزج الأحمر مع الأصفر…»), el_ar_bw_* (fruit and shape names in the books) and el_ar_in_* (lively instructions). The daily generation limit stopped this batch partway; the rest follows.
