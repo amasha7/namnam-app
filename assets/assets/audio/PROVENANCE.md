@@ -35,3 +35,6 @@ Same Farida voice (6aXW46RTUz6Y2lkBGQ1a) and eleven_v4 model, one take each. el_
 
 ## December 28: colours, fruits and vegetables (rest), and the world, daily-life and puzzle instructions
 Same Farida voice (6aXW46RTUz6Y2lkBGQ1a) and eleven_v4 model, one take each, trimmed like the other clips; no pitch or tempo change. The rest of the colour and produce lines (99 clips: el_ar_fv_*, el_ar_cl_*, el_ar_gc_*, el_ar_pm_*, el_ar_bw_*, el_ar_in_*) that the daily limit had stopped, and el_ar_wd_00–51: the instruction of every world, daily-life and puzzle game recorded whole and lively («هَيَّا نُرَتِّبُ! ضَعْ كُلَّ شَيْءٍ فِي مَكَانِهِ الصَّحِيحِ!»).
+
+## December 28: «الحروف العربية» letter cards
+Same Farida voice (6aXW46RTUz6Y2lkBGQ1a) and eleven_v4 model, one take, trimmed like the other clips; no pitch or tempo change. The word «صقر» for the card of «ص»; every other letter name and card word was already recorded.
