@@ -32,3 +32,6 @@ Same voice and model. el_ar_fv_NN_right/wrong («التفاحة… فاكهة!»
 
 ## December 27: «ابني بالأعواد», the new shapes of its map
 Same Farida voice (6aXW46RTUz6Y2lkBGQ1a) and eleven_v4 model, one take each. el_ar_st_rhombus, el_ar_st_plus, el_ar_st_bow, el_ar_st_heart, el_ar_st_fish and el_ar_st_cup: «ابني … زي النموذج» for the six shapes new to the fifteen stages; el_ar_st_name_plus, el_ar_st_name_bow and el_ar_st_name_cup: the shape names «علامة زائد», «فيونكة» and «كأس». Trimmed like the other clips; no pitch or tempo change.
+
+## December 28: colours, fruits and vegetables (rest), and the world, daily-life and puzzle instructions
+Same Farida voice (6aXW46RTUz6Y2lkBGQ1a) and eleven_v4 model, one take each, trimmed like the other clips; no pitch or tempo change. The rest of the colour and produce lines (99 clips: el_ar_fv_*, el_ar_cl_*, el_ar_gc_*, el_ar_pm_*, el_ar_bw_*, el_ar_in_*) that the daily limit had stopped, and el_ar_wd_00–51: the instruction of every world, daily-life and puzzle game recorded whole and lively («هَيَّا نُرَتِّبُ! ضَعْ كُلَّ شَيْءٍ فِي مَكَانِهِ الصَّحِيحِ!»).
