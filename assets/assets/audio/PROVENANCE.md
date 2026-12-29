@@ -40,4 +40,4 @@ Same Farida voice (6aXW46RTUz6Y2lkBGQ1a) and eleven_v4 model, one take each, tri
 Same Farida voice (6aXW46RTUz6Y2lkBGQ1a) and eleven_v4 model, one take, trimmed like the other clips; no pitch or tempo change. The words «صقر» (el_ar_1ad5e594e2ddea0d), «قمر» (el_ar_919ef96a6f025d05) and «هدية» (el_ar_1a7ddae2b77743aa) for the cards of «ص», «ق» and «ه»; every other letter name and card word was already recorded.
 
 ## December 29: «الحيوانات» animal cards
-Same Farida voice (6aXW46RTUz6Y2lkBGQ1a) and eleven_v4 model, one take, trimmed like the other clips; no pitch or tempo change. «حمار وحشي» (el_ar_c117b7b8249f7585), the name on the owner's zebra card; every other animal name was already recorded.
+Same Farida voice (6aXW46RTUz6Y2lkBGQ1a) and eleven_v4 model, one take, trimmed like the other clips; no pitch or tempo change. «حمار وحشي» (el_ar_c117b7b8249f7585), the name on the owner's zebra card; «وحيد القرن» (el_ar_ec0158100cab1c12), the name on the owner's rhino card; every other animal name was already recorded.
