@@ -54,3 +54,6 @@ Same Farida voice (6aXW46RTUz6Y2lkBGQ1a) and eleven_v4 model, one take, trimmed 
 
 ## December 30: «الفواكه» fruit cards
 Same Farida voice (6aXW46RTUz6Y2lkBGQ1a) and eleven_v4 model, one take, trimmed like the other clips; no pitch or tempo change. «برتقال» (el_ar_62e0c7bebbaee518), the name on the owner's orange card; every other fruit name was already recorded.
+
+## December 30: «الخضراوات» vegetable cards
+Same Farida voice (6aXW46RTUz6Y2lkBGQ1a) and eleven_v4 model, one take, trimmed like the other clips; no pitch or tempo change. «ملفوف» (el_ar_0b0699abb6ba80dd), the name on the owner's cabbage card; every other vegetable name was already recorded.
