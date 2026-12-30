@@ -48,3 +48,6 @@ Same Farida voice (6aXW46RTUz6Y2lkBGQ1a) and eleven_v4 model, one take, trimmed 
 
 ## December 30: «الكائنات البحرية» sea cards
 Same Farida voice (6aXW46RTUz6Y2lkBGQ1a) and eleven_v4 model, one take, trimmed like the other clips; no pitch or tempo change. «فرس البحر» (el_ar_2e7a35d1e0c9ce42) and «روبيان» (el_ar_169bae53ffe63ff2), the names on the owner's seahorse and shrimp cards; every other sea name was already recorded.
+
+## December 30: «عائلتي» family cards
+Same Farida voice (6aXW46RTUz6Y2lkBGQ1a) and eleven_v4 model, one take, trimmed like the other clips; no pitch or tempo change. The words on the owner's family cards: «أمي» (el_ar_957b398a759b6bb3), «أبي» (el_ar_e3059a53dc3af9a7), «أخي» (el_ar_e957244b674a3eb2), «أختي» (el_ar_99c039a406e214b6), «جدي» (el_ar_bdcabee1f1bd527b), «جدتي» (el_ar_02312dd6f4e0c12e).
