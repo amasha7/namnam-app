@@ -41,3 +41,6 @@ Same Farida voice (6aXW46RTUz6Y2lkBGQ1a) and eleven_v4 model, one take, trimmed 
 
 ## December 29: «الحيوانات» animal cards
 Same Farida voice (6aXW46RTUz6Y2lkBGQ1a) and eleven_v4 model, one take, trimmed like the other clips; no pitch or tempo change. «حمار وحشي» (el_ar_c117b7b8249f7585), the name on the owner's zebra card; «وحيد القرن» (el_ar_ec0158100cab1c12), the name on the owner's rhino card; every other animal name was already recorded.
+
+## December 30: «الطيور» bird cards
+Same Farida voice (6aXW46RTUz6Y2lkBGQ1a) and eleven_v4 model, one take, trimmed like the other clips; no pitch or tempo change. «كتكوت» (el_ar_c59d0f8f91582376), «بجعة» (el_ar_8253ce6ab827f16c), «حمامة» (el_ar_90765dd85b610e49) and «فلامنجو» (el_ar_735679a11ffa7c24), the names on the owner's chick, swan, pigeon and flamingo cards; every other bird name was already recorded.
