@@ -69,3 +69,6 @@ Same Farida voice (6aXW46RTUz6Y2lkBGQ1a) and eleven_v4 model, one take each, tri
 
 ## December 31: «الأشكال الهندسية» shape cards
 Same Farida voice (6aXW46RTUz6Y2lkBGQ1a) and eleven_v4 model, one take each, trimmed like the other clips; no pitch or tempo change. «مكعب» (el_ar_091e307754f7fbfe), «مخروط» (el_ar_0fadc45d169a8ee6), «أسطوانة» (el_ar_513caa1d4e9090e5), «هرم» (el_ar_41ebfaef266d5763), «متوازي المستطيلات» (el_ar_dbef7af7b80c5992): the shape names on the owner's shape cards that had no recording yet.
+
+## December 31: «المهن والوظائف» job cards
+Same Farida voice (6aXW46RTUz6Y2lkBGQ1a) and eleven_v4 model, one take each, trimmed like the other clips; no pitch or tempo change. «طبيب» (el_ar_3bc9b7054ba47bc8), «ممرضة» (el_ar_74b6d20a5644178e), «رجل إطفاء» (el_ar_cf4caf36b6380f82), «رائد فضاء» (el_ar_9a3c86887805f788), «طباخ» (el_ar_43f447480d2c3826), «صياد» (el_ar_13de2eea6ca7f93f), «خبّاز» (el_ar_7707c3f93554d2c4), «مهندس» (el_ar_b14bd3e5d7080bbe), «نجّار» (el_ar_0389be2b6042e3c9), «ميكانيكي» (el_ar_9d811768b30d7e09), «قبطان» (el_ar_c578524ee8c85942), «سائق» (el_ar_856d15b1234886ae): the job names on the owner's job cards that had no recording yet («طباخ» and «صياد» were voiced with their shadda so they are read طبّاخ and صيّاد).
