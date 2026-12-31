@@ -66,3 +66,6 @@ Same Farida voice (6aXW46RTUz6Y2lkBGQ1a) and eleven_v4 model, one take, trimmed 
 
 ## December 31: «الألوان» colour cards
 Same Farida voice (6aXW46RTUz6Y2lkBGQ1a) and eleven_v4 model, one take each, trimmed like the other clips; no pitch or tempo change. «لافندر» (el_ar_10573e07b4025fac), «كحلي» (el_ar_2c216de971c483e5), «بيج» (el_ar_7ec8943cb7ac7279): the three colour names on the owner's colour cards that had no recording yet.
+
+## December 31: «الأشكال الهندسية» shape cards
+Same Farida voice (6aXW46RTUz6Y2lkBGQ1a) and eleven_v4 model, one take each, trimmed like the other clips; no pitch or tempo change. «مكعب» (el_ar_091e307754f7fbfe), «مخروط» (el_ar_0fadc45d169a8ee6), «أسطوانة» (el_ar_513caa1d4e9090e5), «هرم» (el_ar_41ebfaef266d5763), «متوازي المستطيلات» (el_ar_dbef7af7b80c5992): the shape names on the owner's shape cards that had no recording yet.
