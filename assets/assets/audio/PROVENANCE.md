@@ -63,3 +63,6 @@ Same Farida voice (6aXW46RTUz6Y2lkBGQ1a) and eleven_v4 model, one take, trimmed 
 
 ## December 31: «أجزاء الجسم» neck card
 Same Farida voice (6aXW46RTUz6Y2lkBGQ1a) and eleven_v4 model, one take, trimmed like the other clips; no pitch or tempo change. «رقبة» (el_ar_3c977a9a98dfb9fc), the name on the owner's neck card; «قدم» was already recorded.
+
+## December 31: «الألوان» colour cards
+Same Farida voice (6aXW46RTUz6Y2lkBGQ1a) and eleven_v4 model, one take each, trimmed like the other clips; no pitch or tempo change. «لافندر» (el_ar_10573e07b4025fac), «كحلي» (el_ar_2c216de971c483e5), «بيج» (el_ar_7ec8943cb7ac7279): the three colour names on the owner's colour cards that had no recording yet.
