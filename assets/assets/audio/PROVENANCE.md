@@ -89,3 +89,7 @@ Same Farida voice (6aXW46RTUz6Y2lkBGQ1a) and eleven_v4 model, one take each, the
 Same Farida voice and eleven_v4 model, one take each, fully vowelled, with the direction to speak classical Modern Standard Arabic: «جمل» (el_ar_0159cdb6a9e3be5f, word_bank excerpt moved to match), «الحرف والصورة» question el_ar_lq_ask_04 and answer el_ar_lq_right_04. Trimmed the clean way; no pitch or tempo change.
 
 The owner heard «جمل» still with damma in that take; it is voiced again from «جَمَلْ» with no direction (the take she chose), and the question and answer the same way: el_ar_0159cdb6a9e3be5f, el_ar_lq_ask_04, el_ar_lq_right_04.
+
+## «نكوِّن الكلمة»: question re-recorded as «هيا نكتب كلمة …» (2026-12-31)
+
+el_ar_wb_ask_00 … el_ar_wb_ask_27 were re-recorded with the same voice (Farida), model and flow, one take each, from fully vowelled prompts «[cheerful] هَيَّا نَكْتُبُ كَلِمَةَ <word>!» (جمل written «جَمَلْ»). Each clip was retrimmed and its lead padded to 120 ms. The on-screen instruction and the manifest keys now read «نكتب الكلمة التي تصف الصورة».
