@@ -203059,7 +203059,7 @@ m=A.ip("sea","\u0639\u0627\u0644\u0645 \u0627\u0644\u0628\u062d\u0627\u0631","do
 l=A.ip("birds","\u0623\u0635\u062f\u0642\u0627\u0626\u064a \u0627\u0644\u0637\u064a\u0648\u0631","parrot",B.b7E,B.c.fX(B.vU,A.oa(),a8).bP(0),a4,!1)
 k=A.ip("insects","\u062d\u0634\u0631\u0627\u062a \u0635\u063a\u064a\u0631\u0629",a5,B.bcy,B.c.fX(A.a(["bee","butterfly","ant","beetle","ladybug","dragonfly","grasshopper","fly","mosquito"],a7),A.oa(),a8).bP(0),a4,!1)
 j=A.ip("body","\u0623\u062c\u0632\u0627\u0621 \u0627\u0644\u062c\u0633\u0645","hand",B.aUH,B.c.fX(A.a(["eye","nose","mouth","tongue","teeth","ear","hair","head","hand","arm","back","tummy","fingers","elbow","leg","knee","foot","neck"],a7),A.oa(),a8).bP(0),a4,!1)
-i=A.ip("family","\u0639\u0627\u0626\u0644\u062a\u064a","mother",B.aEF,B.c.fX(A.a(["mother","father","brother","sister","grandmother","grandfather"],a7),A.oa(),a8).bP(0),a4,!1)
+i=A.ip("family","\u0639\u0627\u0626\u0644\u062a\u064a \u0627\u0644\u062c\u0645\u064a\u0644\u0629","mother",B.aEF,B.c.fX(A.a(["mother","father","brother","sister","grandmother","grandfather"],a7),A.oa(),a8).bP(0),a4,!1)
 a7=A.ip("weather","\u0627\u0644\u0637\u0642\u0633 \u0648\u0627\u0644\u0637\u0628\u064a\u0639\u0629","sun",B.avx,B.c.fX(A.a(["sun","cloud","rain","snow","wind","storm","flower","seed","sprout"],a7),A.oa(),a8).bP(0),a4,!1)
 h=A.a([],b0)
 for(g=0;g<21;++g){f=B.vB[g]
