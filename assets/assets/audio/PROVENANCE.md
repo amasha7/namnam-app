@@ -95,3 +95,5 @@ The owner heard «جمل» still with damma in that take; it is voiced again fro
 el_ar_wb_ask_00 … el_ar_wb_ask_27 were re-recorded with the same voice (Farida), model and flow, one take each, from fully vowelled prompts «[cheerful] هَيَّا نَكْتُبُ كَلِمَةَ <word>!» (جمل written «جَمَلْ»). Each clip was retrimmed and its lead padded to 120 ms. The on-screen instruction and the manifest keys now read «نكتب الكلمة التي تصف الصورة».
 
 el_ar_wb_ask_03 (ثعلب) is back to its own take. el_ar_wb_ask_04 (جمل) was rebuilt with no new recording: «هَيَّا نَكْتُبُ كَلِمَةَ» from its own take, joined to the word «جَمَل» from el_ar_0159cdb6a9e3be5f (the clip heard when the word is built), retrimmed and padded to 120 ms.
+
+el_ar_wb_ask_08: «نكوِّن الكلمة» now builds «ذراع» (arm picture) in place of «ذرة». No new recording: «هَيَّا نَكْتُبُ كَلِمَةَ» from the ذرة take, joined to the recorded word «ذراع» (el_ar_fdb8952ea61a1e6c), retrimmed and padded to 120 ms.
