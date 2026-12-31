@@ -84,3 +84,6 @@ No new speech generated. The 1315 Farida clips whose original takes were kept ar
 
 ## December 31: «حِصان», «قمر» and «هاء» in standard Arabic
 Same Farida voice (6aXW46RTUz6Y2lkBGQ1a) and eleven_v4 model, one take each, the fully vowelled text with the direction to speak classical Modern Standard Arabic, so «حِصان» has kasra, «قمر» has a clear qaf and «هاء» is said in full. Trimmed the clean way (150 ms before the voice, at least 120 ms lead); where the letter name came out twice only the first is kept. No pitch or tempo change. «الحرف والصورة»: el_ar_lq_ask_05, el_ar_lq_right_05, el_ar_lq_ask_20, el_ar_lq_right_20, el_ar_lq_ask_25, el_ar_lq_right_25; letter names and hints: el_ar_pl_name_20 («قاف»), el_ar_pl_wrong_20, el_ar_pl_name_25 («هاء»), el_ar_pl_wrong_25; words: «حصان» (el_ar_7d82449e4687ffa4, word_bank excerpt moved to match), «قمر» (el_ar_919ef96a6f025d05), «هدية» (el_ar_1a7ddae2b77743aa).
+
+## December 31: «جَمَل» with fatha and a voiced jeem
+Same Farida voice and eleven_v4 model, one take each, fully vowelled, with the direction to speak classical Modern Standard Arabic: «جمل» (el_ar_0159cdb6a9e3be5f, word_bank excerpt moved to match), «الحرف والصورة» question el_ar_lq_ask_04 and answer el_ar_lq_right_04. Trimmed the clean way; no pitch or tempo change.
