@@ -1,0 +1,20 @@
+<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>حكايات نمنم</title>
+<style>
+@font-face{font-family:k;src:url('../assets/assets/fonts/Baloo-ExtraBold.ttf');font-weight:800}
+html,body{margin:0;height:100%;background:linear-gradient(#fcebf8,#e6d2fb);font-family:k,sans-serif;overflow:hidden}
+main{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;padding:calc(env(safe-area-inset-top) + 12px) 12px calc(env(safe-area-inset-bottom) + 12px);box-sizing:border-box;gap:10px}
+header{width:100%;max-width:720px;display:flex;align-items:center;gap:12px}
+#back{width:56px;height:56px;border-radius:50%;border:4px solid #fff;background:radial-gradient(circle at 35% 30%,#b57cf0,#7a3dc8);color:#fff;font-size:30px;line-height:1;cursor:pointer;box-shadow:0 5px 0 #5a2a99,0 8px 14px rgba(72,14,104,.3);flex:none}
+h1{margin:0;font-size:clamp(20px,5.4vw,30px);font-weight:800;color:rgb(72,14,104)}
+.frame{flex:1;min-height:0;width:100%;display:flex;justify-content:center}
+video{height:100%;max-width:100%;aspect-ratio:9/16;object-fit:contain;border-radius:24px;border:5px solid #fff;background:#000;box-shadow:0 10px 24px rgba(72,14,104,.25)}
+</style>
+<main><header><button id="back" aria-label="رجوع">&#x2192;</button><h1 id="title"></h1></header>
+<div class="frame"><video id="video" controls playsinline autoplay preload="auto"></video></div></main>
+<script>
+const videos={'yellow-bird':{title:'نمنم والعصفور الخجول',file:'yellow-bird',shelf:'learn'},'clean-hero':{title:'نمنم بطل النظافة',file:'clean-hero',shelf:'learn'}};
+const p=new URLSearchParams(location.search),v=videos[p.get('v')];
+if(!v)location.replace('../?tab=stories');
+else{document.getElementById('title').textContent=v.title;document.title=v.title;const el=document.getElementById('video');el.poster='./video/'+v.file+'.jpg';el.src='./video/'+v.file+'.mp4';el.play().catch(()=>{});
+document.getElementById('back').onclick=()=>{el.pause();location.assign('../?tab=stories&section='+v.shelf);};}
+</script></html>
